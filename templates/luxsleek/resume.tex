@@ -1,0 +1,110 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “LuxSleek-CV” by Andreï V. Kostyrka (CC BY 4.0). Adapted: no photo, the sidebar continues on a second page if needed, sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "LuxSleek-CV" 1.1 by Andreï V. Kostyrka (University of Luxembourg)
+% on Overleaf, CC BY 4.0.
+% https://www.overleaf.com/latex/templates/luxsleek-cv/qbvbqmrzxwyj
+% Changes: page size option, no photo, the blue band is drawn on every page and
+% the two columns can continue on to a second page, dates move to their own line
+% when a line is full, sections filled from the resume builder.
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[british]{babel}
+\usepackage[a4paper, left = 6.30mm, right = 12.60mm, top = 9mm, bottom = 9mm]{geometry}
+\usepackage[stretch = 25, shrink = 25, tracking=true, letterspace=30]{microtype}
+\usepackage{xcolor}
+\usepackage{marvosym}
+\usepackage{enumitem}
+\setlist{parsep = 0pt, topsep = 0pt, partopsep = 1pt, itemsep = 1pt, leftmargin = 6mm}
+\usepackage{FiraSans}
+\renewcommand{\familydefault}{\sfdefault}
+\definecolor{cvblue}{HTML}{304263}
+\usepackage{eso-pic}
+\usepackage{paracol}
+\newcommand{\dates}[1]{\unskip\nobreak\hfill\penalty50\hskip1em\null\nobreak\hfill\mbox{\textbf{#1}}}
+\newcommand{\is}{\par\vskip.5ex plus .4ex}
+\newcommand{\smaller}[1]{{\small$\diamond$\ #1}}
+\newcommand{\headleft}[1]{\vspace*{3ex}\textsc{\textbf{#1}}\par%
+    \vspace*{-1.5ex}\hrulefill\par\vspace*{0.7ex}}
+\newcommand{\headright}[1]{\vspace*{2.5ex}\textsc{\Large\color{cvblue}#1}\par%
+     \vspace*{-2ex}{\color{cvblue}\hrulefill}\par}
+\usepackage[hidelinks]{hyperref}
+\AddToShipoutPictureBG{%
+  \AtPageLowerLeft{\color{cvblue!90}\rule{69.30mm}{\paperheight}}%
+  \AtPageUpperLeft{\raisebox{-5mm}{\color{cvblue}\rule{69.30mm}{5mm}}}}
+\begin{document}
+\setlength{\topskip}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\pagestyle{empty}
+\raggedbottom
+\columnratio{0.3207}
+\setlength{\columnsep}{14.30mm}
+\begin{paracol}{2}
+\begin{leftcolumn}
+\color{white}\raggedright
+
+\vspace*{2.5ex}
+\Large Aarav \textbf{\textsc{Sharma}} \normalsize
+
+\vspace*{1ex}
+Data Analyst
+
+\headleft{Profile}
+
+Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+
+\headleft{Contact details}
+
+\small
+\MVAt\ {\small \href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}} \\[0.5ex]
+\Mobilefone\ +91 98765 43210 \\[0.5ex]
+\Mundus\ \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} \\[0.5ex]
+\Mundus\ \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example} \\[0.5ex]
+\Letter\ Pune, India
+\normalsize
+
+\headleft{Skills}
+
+\begin{itemize}
+\item \textbf{Data:} SQL, Excel, Power BI, Python, pandas
+\item \textbf{Business:} Retail KPIs, reporting, stakeholder communication
+\end{itemize}
+
+\end{leftcolumn}
+\begin{rightcolumn}
+\setlength{\parskip}{0.8ex}
+\vspace{2ex}
+
+\headright{Experience}
+
+\textsc{Data Analyst} at \textit{Brightline Retail (Pune).} \dates{Jun 2023 -- Present} \\
+\smaller{Built Power BI dashboards used by 40 store managers every week.} \\
+\smaller{Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.} \\
+\smaller{Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.}
+
+\is
+\textsc{Data Analyst Intern} at \textit{Northwind Analytics (Pune).} \dates{Jan 2023 -- May 2023} \\
+\smaller{Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.}
+
+\headright{Projects}
+
+\textsc{Sales Forecast.} \textit{Python, pandas, Prophet.} \dates{2024} \\
+{\small \href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}} \\
+\smaller{Forecast weekly store sales within 6\% error for 60 stores.}
+
+\headright{Education}
+
+\textsc{B.Com.} \textit{Savitribai Phule Pune University, Pune}. \dates{2019 -- 2022} \\
+\smaller{Google Data Analytics Certificate (2023)}
+
+\headright{Awards}
+
+\smaller{Employee of the quarter, Brightline Retail (Q2 2024)}
+
+\end{rightcolumn}
+\end{paracol}
+
+\end{document}
+

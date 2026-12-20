@@ -1,0 +1,225 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Modern LaTeX CV”, Copyright (c) 2021 Philip Empl (MIT), after Jan Küster’s CV. Adapted: no photo, skills as text, sections filled from the builder’s form.
+% Licence: MIT (https://opensource.org/license/mit)
+%-----------------------------------------------------------------------------
+%	The MIT License (MIT)
+%	Copyright (c) 2021 Philip Empl
+%	Permission is hereby granted, free of charge, to any person obtaining a copy
+%	of this software and associated documentation files (the "Software"), to deal
+%	in the Software without restriction, including without limitation the rights
+%	to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+%	copies of the Software, and to permit persons to whom the Software is
+%	furnished to do so, subject to the following conditions: the above copyright
+%	notice and this permission notice shall be included in all copies or
+%	substantial portions of the Software.
+%	THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+% Adapted from "Modern LaTeX CV": https://www.overleaf.com/latex/templates/modern-latex-cv/qmdwjvcrcrph
+% Changes: page size option, no photo or QR code, skills listed as text (no
+% level bars), text blocks top-aligned and ragged right so long lines wrap
+% cleanly, sections filled from the resume builder.
+%-----------------------------------------------------------------------------
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{xstring, xifthen}
+\usepackage[default]{raleway}
+\renewcommand*\familydefault{\sfdefault}
+\usepackage[T1]{fontenc}
+\usepackage{moresize}
+\usepackage{fontawesome}
+\newcommand*{\vcenteredhbox}[1]{\begingroup
+\setbox0=\hbox{#1}\parbox{\wd0}{\box0}\endgroup}
+\newcommand{\icon}[3] {
+	\makebox(#2, #2){\textcolor{maincol}{\csname fa#1\endcsname}}
+}
+\newcommand{\icontext}[4]{
+	\vcenteredhbox{\icon{#1}{#2}{#3}}  \hspace{2pt}  \parbox[t]{\dimexpr\linewidth-#2pt-12pt\relax}{\raggedright\textcolor{#4}{#3}}
+}
+\newcommand{\iconhref}[5]{
+    \vcenteredhbox{\icon{#1}{#2}{#5}}  \hspace{2pt}  \parbox[t]{\dimexpr\linewidth-#2pt-12pt\relax}{\raggedright\href{#4}{\textcolor{#5}{#3}}}
+}
+\newcommand{\iconemail}[5]{
+    \vcenteredhbox{\icon{#1}{#2}{#5}}  \hspace{2pt}  \parbox[t]{\dimexpr\linewidth-#2pt-12pt\relax}{\raggedright\href{mailto:#4}{\textcolor{#5}{#3}}}
+}
+\usepackage{paracol}
+\usepackage{tikzpagenodes}
+\usetikzlibrary{calc}
+\usepackage{atbegshi}
+\usepackage[a4paper]{geometry}
+\geometry{top=1.6cm, bottom=1.4cm, left=1cm, right=1cm}
+\usepackage{fancyhdr}
+\pagestyle{empty}
+\setlength{\parindent}{0mm}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{shapes, backgrounds}
+\usepackage{color}
+\definecolor{maincol}{RGB}{ 64,64,64}
+\definecolor{darkcol}{RGB}{ 70, 70, 70 }
+\definecolor{lightcol}{RGB}{245,245,245}
+\definecolor{accentcol}{RGB}{59,77,97}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\mpwidth}{\linewidth-\fboxsep-\fboxsep}
+\newcommand{\cvlist}[1] {
+	\begin{itemize}{#1}\end{itemize}
+}
+\newcommand{\cvtext}[1] {
+	\begin{tabular*}{1\mpwidth}{p{\dimexpr(\mpwidth)-2\tabcolsep\relax}}
+		\parbox{\dimexpr(\mpwidth)-2\tabcolsep\relax}{#1}
+	\end{tabular*}
+}
+% (added) top-aligned, ragged-right variant for text that may wrap
+\newcommand{\cvtextt}[1] {
+	\begin{tabular*}{1\mpwidth}{p{\dimexpr(\mpwidth)-2\tabcolsep\relax}}
+		\parbox[t]{\dimexpr(\mpwidth)-2\tabcolsep\relax}{\raggedright #1}
+	\end{tabular*}
+}
+\newcommand{\cvsection}[1] {
+	\vspace{14pt}
+	\cvtext{
+		\textbf{\LARGE{\textcolor{darkcol}{#1}}}\\[-4pt]
+		\textcolor{accentcol}{ \rule{0.2\textwidth}{1.5pt} } \\
+	}
+}
+\newcommand{\cvevent}[7] {
+	\parbox{\mpwidth}{
+		\begin{tabular*}{1\mpwidth}{p{\dimexpr(\mpwidth)-(0.32\mpwidth)-2\fboxsep-4\tabcolsep\relax}  r}
+	 		\textcolor{black}{\textbf{#2}} & \colorbox{accentcol}{\parbox[t]{0.32\mpwidth}{\centering\textcolor{white}{\small\bfseries #1}}} \\
+			\textcolor{maincol}{{#3}} & \\
+		\end{tabular*}\\[8pt]
+		\ifthenelse{\isempty{#4}}{}{
+			\cvtextt{#4}\\
+		}
+	}
+	\ifthenelse{\isempty{#5}}{}{
+		\vspace{9pt}
+		{#5}
+	}
+	\par\vspace{14pt}
+}
+\newcommand{\cvmetaevent}[4] {
+	\textcolor{maincol} {\cvtext{\textbf{\begin{flushleft}#1\end{flushleft}}}}
+	\ifthenelse{\isempty{#2}}{}{
+	\textcolor{darkcol} {\cvtextt{\textbf{#2}} }
+	}
+	\ifthenelse{\isempty{#3}}{}{
+		\cvtextt{{ \textcolor{darkcol} {#3} }}\\
+	}
+	\cvtextt{#4}\\[14pt]
+}
+% (added) a labelled skill group as text
+\newcommand{\cvskilltext}[2] {
+	\cvtextt{\textbf{\textcolor{maincol}{#1}}\\[2pt] #2}\\[10pt]
+}
+\newcommand\Header[1]{%
+\begin{tikzpicture}[remember picture,overlay]
+\fill[accentcol]
+  (current page.north west) -- (current page.north east) --
+  ([yshift=50pt]current page.north east|-current page text area.north east) --
+  ([yshift=50pt,xshift=-3cm]current page.north|-current page text area.north) --
+  ([yshift=10pt,xshift=-5cm]current page.north|-current page text area.north) --
+  ([yshift=10pt]current page.north west|-current page text area.north west) -- cycle;
+\node[font=\sffamily\bfseries\color{white},anchor=west,
+  xshift=0.7cm,yshift=-0.32cm] at (current page.north west)
+  {\fontsize{12}{12}\selectfont {#1}};
+\end{tikzpicture}%
+}
+\newcommand\Footer[1]{%
+\begin{tikzpicture}[remember picture,overlay]
+\fill[lightcol]
+  (current page.south east) -- (current page.south west) --
+  ([yshift=-80pt]current page.south east|-current page text area.south east) --
+  ([yshift=-80pt,xshift=-6cm]current page.south|-current page text area.south) --
+  ([xshift=-2.5cm,yshift=-10pt]current page.south|-current page text area.south) --
+  ([yshift=-10pt]current page.south east|-current page text area.south east) -- cycle;
+\end{tikzpicture}%
+}
+\begin{document}
+\AtBeginShipout{\AtBeginShipoutAddToBox{\Header{RESUME}\Footer{}}}
+\columnratio{0.31}
+\setlength{\columnsep}{2.2em}
+\setlength{\columnseprule}{4pt}
+\colseprulecolor{lightcol}
+\begin{paracol}{2}
+\begin{leftcolumn}
+
+\fcolorbox{white}{white}{\begin{minipage}[c]{1\mpwidth}\raggedright
+		\LARGE{\textbf{\textcolor{maincol}{Aarav Sharma}}} \\[2pt]
+		\normalsize{ \textcolor{maincol} {Data Analyst} }
+\end{minipage}}
+
+\cvsection{Contact}
+
+\icontext{MapMarker}{12}{Pune, India}{black}\\[6pt]
+\icontext{MobilePhone}{12}{+91 98765 43210}{black}\\[6pt]
+\iconemail{Envelope}{12}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}{aarav.sharma@example.com}{black}\\[6pt]
+\iconhref{Linkedin}{12}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example}{https://linkedin.com/in/aarav-example}{black}\\[6pt]
+\iconhref{Github}{12}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}{https://github.com/aarav-example}{black}\\[6pt]
+
+\cvsection{Skills}
+
+\cvskilltext{Data}{SQL, Excel, Power BI, Python, pandas}
+\cvskilltext{Business}{Retail KPIs, reporting, stakeholder communication}
+
+\cvsection{Education}
+
+\cvmetaevent{2019 -- 2022}{B.Com}{Savitribai Phule Pune University, Pune}{Google Data Analytics Certificate (2023)}
+
+\end{leftcolumn}
+
+\begin{rightcolumn}
+
+\cvsection{Profile}
+
+\cvtextt{Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.}
+
+\cvsection{Work experience}
+
+\cvevent
+	{Jun 2023 -- Present}
+	{Data Analyst}
+	{Brightline Retail, Pune}
+	{}
+	{\cvlist{
+		\item Built Power BI dashboards used by 40 store managers every week.
+		\item Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+		\item Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+	}}
+	{}
+	{}
+\cvevent
+	{Jan 2023 -- May 2023}
+	{Data Analyst Intern}
+	{Northwind Analytics, Pune}
+	{}
+	{\cvlist{
+		\item Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+	}}
+	{}
+	{}
+
+\cvsection{Projects}
+
+\cvevent
+	{2024}
+	{Sales Forecast}
+	{Python, pandas, Prophet \textperiodcentered{} \href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}}
+	{}
+	{\cvlist{
+		\item Forecast weekly store sales within 6\% error for 60 stores.
+	}}
+	{}
+	{}
+
+\cvsection{Achievements}
+
+\cvlist{
+		\item Employee of the quarter, Brightline Retail (Q2 2024)
+	}
+
+\end{rightcolumn}
+
+\end{paracol}
+
+\end{document}
+

@@ -1,0 +1,170 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Resume/CV” by Stefan Radu (CC BY 4.0). Adapted: the Cormorant Garamond and Source Serif Pro packages for pdfLaTeX instead of fontspec, sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "Resume/CV" by Stefan Radu on Overleaf, CC BY 4.0
+% https://www.overleaf.com/latex/templates/resume-slash-cv/
+% Changes: page size option, pdfLaTeX with the CormorantGaramond and Source Serif
+% Pro packages (same typefaces) instead of fontspec, the dark band only on the
+% first page, sections filled from the resume builder.
+\documentclass[11pt]{article}
+\usepackage[reset, a4paper, margin=6mm, top=7mm, right=4mm]{geometry}
+\usepackage{ragged2e}
+\usepackage{xcolor}
+\usepackage[normalem]{ulem}
+\usepackage{paracol}
+\usepackage[T1]{fontenc}
+\usepackage{CormorantGaramond}
+\renewcommand{\sfdefault}{SourceSerifPro-LF}
+\usepackage{eso-pic}
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\setlist[itemize]{noitemsep, topsep=-2pt, leftmargin=2ex}
+\renewcommand{\familydefault}{\rmdefault}
+\pagestyle{empty}
+\parindent=0pt
+\renewcommand{\ULdepth}{3pt}
+\renewcommand{\ULthickness}{0.5pt}
+\hypersetup{
+    colorlinks=false,
+    pdfborder = {0 0 0},
+}
+\tolerance=1
+\emergencystretch=\maxdimen
+\hyphenpenalty=10000
+\hbadness=10000
+\newcommand\titlethin{\fontfamily{CormorantGaramond-LF}\fontseries{light}\selectfont}
+\newcommand\titlethick{\fontfamily{CormorantGaramond-LF}\fontseries{medium}\selectfont}
+\newcommand\titlebold{\fontfamily{CormorantGaramond-LF}\fontseries{bold}\selectfont}
+% The dark band was a fixed 9% of the page; it now also reaches below the title
+% when a long contact line wraps (measured first, never shorter than before).
+\newdimen\jsbandh
+\newcommand{\resumetitle}[3]{
+    \setbox0=\vbox{\hsize=\linewidth\centering\titlethin\Huge{#1}\titlethick\Huge{#2} \\ \vspace{2mm}\textrm{\Large{#3}}\par}%
+    \setbox2=\vbox{\hsize=\linewidth\centering\titlethin\Huge{#1}\titlethick\Huge{#2} \\ \vspace{2mm}\textrm{\Large{x}}\par}%
+    \global\jsbandh=\dimexpr0.09\paperheight+\ht0+\dp0-\ht2-\dp2\relax
+    \ifdim\jsbandh<0.09\paperheight\global\jsbandh=0.09\paperheight\fi
+    \AddToShipoutPictureBG*{
+        \AtPageUpperLeft {
+        \raisebox{-\jsbandh}{
+            \color{black!85}\rule{2\paperwidth}{\paperheight}}
+        }}
+    \begin{Center}
+        \begingroup
+        \titlethin
+        \color{black!10}\Huge{#1}
+        \titlethick
+        \color{black!5}\Huge{#2} \\
+        \vspace{2mm}
+        \textrm{\color{black!15}\Large{#3}}
+        \endgroup
+    \end{Center}
+    \vspace{7mm}
+}
+\newcommand{\sectiontitle}[1]{
+    \begingroup
+        \titlebold
+        \uline{\Large\uppercase{#1}  }
+        \vspace{1.7mm}
+    \endgroup
+}
+\newcommand{\sectioncontent}[1]{
+    \begingroup
+        \begin{FlushLeft}
+        \vspace{-3mm}
+        \sffamily\small#1
+        \end{FlushLeft}
+    \endgroup
+    \vspace{2mm}
+}
+\newcommand{\job}[3]{
+    \begingroup
+        \textbf{\small#1}\ifx&#2&\else{} - \small#2\fi
+        \hfill\color{black!70}\small{#3}
+    \endgroup
+}
+\newcommand{\honor}[1]{
+    #1 \\
+    \vspace{1.5mm}
+}
+\begin{document}
+
+\resumetitle{Aarav}{Sharma}{
+    Data Analyst |
+    \href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com} |
+    +91 98765 43210 |
+    Pune, India
+}
+
+\columnratio{0.31}
+\setlength{\columnsep}{7mm}
+\begin{paracol}{2}
+
+\sectiontitle{about me}
+
+\sectioncontent{
+    Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+}
+
+\sectiontitle{education}
+
+\sectioncontent{
+    \textbf{B.Com} \\
+    Savitribai Phule Pune University, Pune \\
+    Google Data Analytics Certificate (2023) \\
+    \textcolor{black!70}{2019 -- 2022} \\
+}
+
+\sectiontitle{links}
+
+\sectioncontent{
+    \faIcon{github-alt}\hspace{2mm}
+    \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example} \\
+    \faIcon{linkedin-in}\hspace{2.1mm}
+    \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example}
+}
+
+\sectiontitle{skills}
+
+\sectioncontent{
+    \honor{\textcolor{black!70}{Data} - SQL, Excel, Power BI, Python, pandas}
+    \honor{\textcolor{black!70}{Business} - Retail KPIs, reporting, stakeholder communication}
+}
+
+\sectiontitle{Honors \& Awards}
+
+\sectioncontent{
+    \honor{Employee of the quarter, Brightline Retail (Q2 2024)}
+}
+
+\switchcolumn
+
+\sectiontitle{Experience}
+
+\sectioncontent{
+    \job{Data Analyst}{Brightline Retail, Pune}{Jun 2023 -- Present}
+\begin{itemize}
+\item Built Power BI dashboards used by 40 store managers every week.
+\item Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+\item Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+\end{itemize}
+    \vspace{1mm}
+    \job{Data Analyst Intern}{Northwind Analytics, Pune}{Jan 2023 -- May 2023}
+\begin{itemize}
+\item Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+\end{itemize}
+}
+
+\sectiontitle{Personal Projects}
+
+\sectioncontent{
+    \job{Sales Forecast}{Python, pandas, Prophet, \href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}}{2024}
+\begin{itemize}
+\item Forecast weekly store sales within 6\% error for 60 stores.
+\end{itemize}
+}
+
+\end{paracol}
+
+\end{document}
+

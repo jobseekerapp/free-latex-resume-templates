@@ -1,0 +1,83 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Clean Academic CV Template” by Matthew R. DeVerna (CC BY 4.0). Adapted: one file instead of section sub-files, no bibliography, sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "Clean Academic CV Template" by Matthew R. DeVerna on Overleaf, CC BY 4.0
+% https://www.overleaf.com/latex/templates/clean-academic-cv-template/tjpjkzmvztwn
+% Changes: page size option, one file instead of section sub-files, no
+% bibliography (biber), sections filled from the resume builder.
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=0.85in]{geometry}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{ragged2e}
+\usepackage{kpfonts}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\definecolor{cornflowerblue}{RGB}{100,149,237}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    breaklinks=true,
+    linkcolor=cornflowerblue,
+    urlcolor=cornflowerblue,
+    anchorcolor=cornflowerblue,
+    citecolor=cornflowerblue,
+}
+\pagestyle{empty}
+\setlist[itemize]{nosep, leftmargin=1.2em, topsep=1pt}
+\newcommand{\mytitle}[2]{
+  \begin{center}
+    \Large\textbf{#1}\normalsize \\
+    #2
+  \end{center}
+}
+\newcommand{\entry}[2]{\noindent\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.1in}>{\raggedright\arraybackslash}p{\dimexpr\linewidth-1.1in-2\tabcolsep}@{}}#1 & #2\end{tabular}\par\vspace{3pt}}
+\begin{document}
+
+\mytitle{Aarav Sharma}{Data Analyst \\
+    \href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com} \\
+    +91 98765 43210 \\
+    \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} \\
+    \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example} \\
+    Pune, India}
+
+\RaggedRight
+
+\section*{Profile}
+
+Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+
+\section*{Education}
+
+\entry{2019 -- 2022}{\textbf{B.Com}, Savitribai Phule Pune University, Pune\newline Google Data Analytics Certificate (2023)}
+
+\section*{Experience}
+
+\entry{Jun 2023 -- Present}{\textbf{Data Analyst}, Brightline Retail, Pune\begin{itemize}
+\item Built Power BI dashboards used by 40 store managers every week.
+\item Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+\item Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+\end{itemize}}
+\entry{Jan 2023 -- May 2023}{\textbf{Data Analyst Intern}, Northwind Analytics, Pune\begin{itemize}
+\item Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+\end{itemize}}
+
+\section*{Projects \& Software}
+
+\entry{2024}{\textbf{Sales Forecast}, Python, pandas, Prophet (\href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast})\begin{itemize}
+\item Forecast weekly store sales within 6\% error for 60 stores.
+\end{itemize}}
+
+\section*{Awards \& Honors}
+
+\begin{itemize}
+\item Employee of the quarter, Brightline Retail (Q2 2024)
+\end{itemize}
+
+\section*{Skills}
+
+\entry{Data}{SQL, Excel, Power BI, Python, pandas}
+\entry{Business}{Retail KPIs, reporting, stakeholder communication}
+
+\end{document}
+

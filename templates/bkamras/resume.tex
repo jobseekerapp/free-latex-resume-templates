@@ -1,0 +1,72 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Brian Kamrass Resume Template” by Brian Kamras (CC BY 4.0). Adapted: column widths follow the page, the skills table is not a float, sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "Brian Kamrass Resume Template" by Brian Kamras on Overleaf, CC BY 4.0
+% https://www.overleaf.com/latex/templates/brian-kamrass-resume-template/ngxtcmyjbsxp
+% Changes: page size option, column widths relative to the page, the skills table
+% is not a float, sections filled from the resume builder.
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,left=1in,top=0.6in,right=1in,bottom=0.6in]{geometry}
+\usepackage{cmbright}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\pagenumbering{gobble}
+\setlength{\parindent}{0pt}
+\definecolor{cream}{HTML}{eff0f1}
+\definecolor{light-blueish}{HTML}{3daee9}
+\definecolor{brey}{HTML}{222222}
+\definecolor{cyan}{HTML}{005577}
+\newcommand\liner{\leavevmode\xleaders\hbox{\textcolor{cyan}{--}}\hfill\kern0pt}
+\newcommand\cvsection[1]{\par\vspace{10pt}\large{\textcolor{brey}{#1}} \liner\par\normalsize\vspace{4pt}}
+\begin{document}
+
+\begin{center}
+\begin{tabular}{p{0.36\textwidth}|p{0.56\textwidth}}
+  {\raggedright \textbf{Aarav} Sharma \newline Data Analyst \newline \href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com} \newline +91 98765 43210 \newline Pune, India \newline \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} \newline \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}} & \large{Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.}
+\end{tabular}
+\end{center}
+
+\cvsection{SKILLS}
+
+\noindent\begin{tabular}{@{}>{\bfseries\raggedright\arraybackslash}p{0.24\textwidth}@{\hspace{0.02\textwidth}}>{\raggedright\arraybackslash}p{0.74\textwidth}@{}}
+Data & SQL, Excel, Power BI, Python, pandas \\
+Business & Retail KPIs, reporting, stakeholder communication \\
+\end{tabular}\par\vspace{4pt}
+
+\cvsection{WORK EXPERIENCE}
+
+\textbf{Data Analyst}, Brightline Retail, Pune \hfill Jun 2023 -- Present
+\begin{itemize}
+\item Built Power BI dashboards used by 40 store managers every week.
+\item Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+\item Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+\end{itemize}
+\textbf{Data Analyst Intern}, Northwind Analytics, Pune \hfill Jan 2023 -- May 2023
+\begin{itemize}
+\item Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+\end{itemize}
+
+\cvsection{PROJECTS}
+
+\textbf{Sales Forecast} (Python, pandas, Prophet) -- \href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast} \hfill 2024
+\begin{itemize}
+\item Forecast weekly store sales within 6\% error for 60 stores.
+\end{itemize}
+
+\cvsection{EDUCATION}
+
+\textbf{B.Com}, Savitribai Phule Pune University, Pune \hfill 2019 -- 2022\\
+\textit{Google Data Analytics Certificate (2023)}\par\vspace{4pt}
+
+\cvsection{AWARDS}
+
+\begin{itemize}
+\item Employee of the quarter, Brightline Retail (Q2 2024)
+\end{itemize}
+
+\end{document}
+

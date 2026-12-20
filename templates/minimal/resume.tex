@@ -1,0 +1,89 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Minimal CV Template” by Matheus Hostert (CC BY 4.0). Adapted: sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "Minimal CV Template" by Matheus Hostert, CC BY 4.0
+% https://www.overleaf.com/latex/templates/minimal-cv-template/hnvkvrchysmg
+% Changes: page size option, sections filled from the resume builder, \textBF
+% simplified (same look; the original box trick fails on zero-height text).
+\documentclass[a4paper,11pt]{article}
+\usepackage[bottom=0.8in,top=0.8in, left=0.8in,right=0.8in]{geometry}
+\pagestyle{empty}
+\usepackage[T1]{fontenc}
+\usepackage{newtxmath,newtxtext}
+\usepackage{parskip}
+\usepackage{titlesec}
+\usepackage{graphicx}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{hyperref}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{colorlinks,breaklinks,urlcolor={linkcolour!90}, linkcolor={linkcolour!90}}
+\linespread{1.1}
+\titleformat{\section}{\color{black} \large}{}{0em}{}[\color{black}]
+\titlespacing{\section}{0pt}{3pt}{3pt}
+\newcommand{\sectitle}[1]{
+    \vspace{1.5ex}
+    \section{#1}
+    \vspace{-3ex}
+    \noindent\rule{\textwidth}{0.7pt}
+    \vspace{-4ex}
+}
+\def\textBF#1{\textcolor{linkcolour}{#1}}
+\parindent=0pt
+\begin{document}
+
+\begin{minipage}{\textwidth}
+    \vspace{7ex}
+        \par{
+        \centering
+        \vspace{-0.9in}
+            \textcolor{linkcolour}{\Large \MakeUppercase{Aarav Sharma}}\\ Data Analyst
+        \par}
+\end{minipage}
+
+\begin{center}
+Pune, India \,$\cdot$\, +91 98765 43210 \,$\cdot$\, \href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com} \,$\cdot$\, \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} \,$\cdot$\, \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}
+\end{center}
+
+Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+
+\sectitle{Skills}
+
+\textBF{Data} --- SQL, Excel, Power BI, Python, pandas
+
+\textBF{Business} --- Retail KPIs, reporting, stakeholder communication
+
+\sectitle{Experience}
+
+\textBF{Data Analyst} --- Brightline Retail, Pune \hfill Jun 2023 -- Present
+\vspace{-1ex}\begin{itemize}\setlength\itemsep{0pt}
+\item Built Power BI dashboards used by 40 store managers every week.
+\item Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+\item Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+\end{itemize}
+
+\textBF{Data Analyst Intern} --- Northwind Analytics, Pune \hfill Jan 2023 -- May 2023
+\vspace{-1ex}\begin{itemize}\setlength\itemsep{0pt}
+\item Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+\end{itemize}
+
+\sectitle{Projects}
+
+\textBF{Sales Forecast} --- Python, pandas, Prophet (\href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}) \hfill 2024
+\vspace{-1ex}\begin{itemize}\setlength\itemsep{0pt}
+\item Forecast weekly store sales within 6\% error for 60 stores.
+\end{itemize}
+
+\sectitle{Education}
+
+\textBF{B.Com} -- {Savitribai Phule Pune University, Pune} \hfill {2019 -- 2022}
+
+Google Data Analytics Certificate (2023)
+
+\sectitle{Achievements}
+
+\vspace{-1ex}\begin{itemize}\setlength\itemsep{0pt}
+\item Employee of the quarter, Brightline Retail (Q2 2024)
+\end{itemize}
+
+\end{document}
+

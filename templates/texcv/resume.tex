@@ -1,0 +1,165 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “TeX Curriculum Vitae” by Big-Blob (CC BY 4.0). Adapted: no photo, 10pt, contact in two columns, sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "TeX Curriculum Vitae" by Big-Blob on Overleaf, CC BY 4.0
+% https://www.overleaf.com/latex/templates/tex-curriculum-vitae/jbchmrjtdmzv
+% Changes: page size option, 10pt instead of 12pt, no photo, contact details
+% in two columns, slightly tighter spacing, entries take any number of
+% bullets, sections filled from
+% the resume builder.
+\documentclass[10pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{tgpagella}
+\usepackage{geometry}
+\usepackage{sectsty}
+\usepackage{fontawesome5}
+\usepackage{xcolor}
+\usepackage{xstring}
+\usepackage[hidelinks]{hyperref}
+\geometry{
+  a4paper,
+  left=20mm,
+  right=20mm,
+  bottom=10mm,
+  top=12mm
+}
+\pagestyle{empty}
+\sectionfont{
+    \fontfamily{qag}\selectfont
+    \sectionrule{0pt}{0pt}{-8pt}{1.5pt}
+}
+\definecolor{redBlood}{RGB}{188, 20, 20}
+\definecolor{grayShy}{RGB}{153, 150, 142}
+\newcommand{\mainColor}{redBlood}
+\newcommand{\shspace}{\hspace*{0.5em}}
+\newcommand{\negxvspace}{\vspace*{-0.2em}}
+\newcommand{\negsvspace}{\vspace*{-0.5em}}
+\newcommand{\svspace}{\vspace*{0.5em}}
+\newcommand{\mvspace}{\vspace*{1em}}
+\newcommand{\boxAwesome}[1]{
+   \makebox[1.50em][c]{
+      #1
+   }
+}
+\newcommand{\job}[1]{
+  \large
+  \color{grayShy}
+  \begin{center} \textsc{\MakeLowercase{#1}} \end{center}\par \svspace
+}
+\newcommand{\name}[3]{
+    \Huge
+    \fontfamily{phv}\selectfont
+    \begin{center} \color{\mainColor} \textbf{\MakeUppercase{#1}} \color{black} \textbf{#2} \end{center}\par
+    \negxvspace
+    \job{#3}
+    \normalsize\normalfont
+    \color{black}
+}
+\newcommand{\cvsection}[2]{
+    \section*{
+        \color{\mainColor} \boxAwesome{#1} \StrSplit{#2}{3}{\csA}{\csB} \csA\color{black}\csB
+    }
+}
+\newcommand{\info}[2]{
+  \noindent\hangindent=2em\hangafter=0
+  \boxAwesome{#1}
+  #2 \par
+  \svspace
+}
+\newcommand{\doubleSkill}[3]{
+    \noindent\hangindent=1.5em\hangafter=0
+    \faAngleRight
+    \boxAwesome{#1} \textbf{#2} \shspace #3 \par \svspace
+}
+% param 1: what, 2: when, 3: where, 4: \item lines (any number)
+\newcommand{\work}[4]{
+    \noindent \textbf{#1}
+    \hfill
+    \framebox{
+      \parbox{9em}{
+      \centering\small\textbf{#2}
+    }} \par
+    \noindent \color{grayShy} \textsc{\MakeLowercase{#3}} \color{black} \par
+    \begin{itemize}
+#4
+    \end{itemize}
+    \normalsize \par
+}
+\newcommand{\education}[3]{
+   \noindent \textbf{#1}
+   \hfill
+   \framebox{
+      \parbox{9em}{
+      \centering\small\textbf{#2}
+    }} \par
+    \noindent \color{grayShy} \textsc{\MakeLowercase{#3}} \color{black} \par
+    \svspace
+    \normalsize \par
+}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+
+\name{Aarav}{Sharma}{Data Analyst}
+
+\noindent\begin{tabular}{@{}p{0.49\textwidth}p{0.49\textwidth}@{}}
+\boxAwesome{\faEnvelopeOpen} \texttt{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com} & \boxAwesome{\faPhone} +91 98765 43210 \\[4pt]
+\boxAwesome{\faMap} Pune, India & \boxAwesome{\faLinkedin} \texttt{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} \\[4pt]
+\boxAwesome{\faGithub} \texttt{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example} &  \\[4pt]
+\end{tabular}
+
+\cvsection{\faUser}{Profile}
+
+\svspace
+
+Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+
+\cvsection{\faDna}{Skills}
+
+\svspace
+
+\doubleSkill{\faCogs}{Data}{SQL \textbullet{} Excel \textbullet{} Power BI \textbullet{} Python \textbullet{} pandas}
+\doubleSkill{\faCogs}{Business}{Retail KPIs \textbullet{} reporting \textbullet{} stakeholder communication}
+
+\cvsection{\faBriefcase}{Work Experience}
+
+\svspace
+
+\work{Data Analyst}{Jun 2023 -- Present}{Brightline Retail - Pune}{
+          \item[\faAngleRight] Built Power BI dashboards used by 40 store managers every week.
+          \negxvspace
+          \item[\faAngleRight] Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+          \negxvspace
+          \item[\faAngleRight] Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+          \negxvspace
+}
+\work{Data Analyst Intern}{Jan 2023 -- May 2023}{Northwind Analytics - Pune}{
+          \item[\faAngleRight] Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+          \negxvspace
+}
+
+\cvsection{\faLaptopCode}{Projects}
+
+\svspace
+
+\work{Sales Forecast}{2024}{Python, pandas, Prophet - github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}{
+          \item[\faAngleRight] Forecast weekly store sales within 6\% error for 60 stores.
+          \negxvspace
+}
+
+\cvsection{\faGraduationCap}{Education}
+
+\svspace
+
+\education{B.Com}{2019 -- 2022}{Savitribai Phule Pune University - Pune - Google Data Analytics Certificate (2023)}
+
+\cvsection{\faTrophy}{Achievements}
+
+\svspace
+
+\noindent\hangindent=1.5em\hangafter=0
+\faAngleRight\shspace Employee of the quarter, Brightline Retail (Q2 2024)\par\svspace
+
+\end{document}
+

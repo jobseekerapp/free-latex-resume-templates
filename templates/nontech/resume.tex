@@ -1,0 +1,85 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “2 Page Non-Tech Resume for Undergraduates” by Shailee Suryawanshi (CC BY 4.0). Adapted: a name-and-contact header instead of the space left for an institute banner, sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "2 Page Non-Tech Resume for Undergraduates" by Shailee Suryawanshi
+% on Overleaf, CC BY 4.0.
+% https://www.overleaf.com/latex/templates/2-page-non-tech-resume-for-undergraduates/
+% Changes: page size option, a name-and-contact header instead of the space left
+% for an institute banner, sections filled from the resume builder.
+\documentclass[10pt]{article}
+\usepackage[a4paper,bottom = 0.6in,left = 0.75in,right = 0.75in,top = 1cm]{geometry}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{textcomp}
+\usepackage[colorlinks=false,pdfborder={0 0 0}]{hyperref}
+\usepackage[usenames, dvipsnames]{color}
+\definecolor{myblue}{RGB}{76,81,150}
+\newcommand{\xfilll}[2][1ex]{
+\dimen0=#2\advance\dimen0 by #1
+\leaders\hrule height \dimen0 depth -#1\hfill}
+\titleformat{\section}{\large\scshape\raggedright}{}{0em}{}
+\titlespacing*{\section}{0pt}{8pt}{2pt}
+\renewcommand\labelitemi{\raisebox{0.4ex}{\tiny$\bullet$}}
+\renewcommand{\labelitemii}{$\cdot$}
+\setlist[itemize]{itemsep = -0.75 mm, topsep=2pt, after=\vspace{3pt}}
+\setlength{\parindent}{0pt}
+\pagenumbering{gobble}
+\begin{document}
+
+\begin{center}
+{\Huge\scshape\color{myblue} Aarav Sharma}\\[3pt]
+{\large Data Analyst}\\[3pt]
++91 98765 43210 $\cdot$ \href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com} $\cdot$ Pune, India $\cdot$ \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} $\cdot$ \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}
+\end{center}
+
+\section*{{\LARGE \color{myblue}Profile}\xfilll[0pt]{0.5pt}}
+
+Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+
+\section*{{\LARGE \color{myblue}Scholastic Achievements}\xfilll[0pt]{0.5pt}}
+
+\begin{itemize}[leftmargin=*]
+\item \noindent Employee of the quarter, Brightline Retail (Q2 2024)
+\end{itemize}
+
+\section*{{\LARGE \color{myblue}Professional Experience}\xfilll[0pt]{0.5pt}}
+
+\textbf{\large Data Analyst --- \normalfont{Brightline Retail}} \hfill {\ \small [Jun 2023 -- Present]}\\[-0.05cm]
+\emph{Pune}
+\begin{itemize}
+	\item \noindent Built Power BI dashboards used by 40 store managers every week.
+	\item \noindent Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+	\item \noindent Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+\end{itemize}
+
+\textbf{\large Data Analyst Intern --- \normalfont{Northwind Analytics}} \hfill {\ \small [Jan 2023 -- May 2023]}\\[-0.05cm]
+\emph{Pune}
+\begin{itemize}
+	\item \noindent Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+\end{itemize}
+
+\section*{{\LARGE \color{myblue}Projects}\xfilll[0pt]{0.5pt}}
+
+\textbf{\large Sales Forecast --- \normalfont{Python, pandas, Prophet}} \hfill {\ \small [2024]}\\[-0.05cm]
+\emph{\href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}}
+\begin{itemize}
+	\item \noindent Forecast weekly store sales within 6\% error for 60 stores.
+\end{itemize}
+
+\section*{{\LARGE \color{myblue}Education}\xfilll[0pt]{0.5pt}}
+
+\textbf{\large B.Com --- \normalfont{Savitribai Phule Pune University}} \hfill {\ \small [2019 -- 2022]}\\[-0.05cm]
+\emph{Pune --- Google Data Analytics Certificate (2023)}\par\vspace{4pt}
+
+\section*{{\LARGE \color{myblue}Technical Skills}\xfilll[0pt]{0.5pt}}
+
+\begin{itemize}[leftmargin=*]
+\item \noindent \textbf{Data:} SQL, Excel, Power BI, Python, pandas
+\item \noindent \textbf{Business:} Retail KPIs, reporting, stakeholder communication
+\end{itemize}
+
+\end{document}
+

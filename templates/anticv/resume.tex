@@ -1,0 +1,102 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Anti CV” by Stephen Fay, based on the HowToTeX.com CV template (CC BY 4.0). Adapted: an ordinary CV instead of the “rejections” joke, sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "Anti CV" by Stephen Fay on Overleaf, CC BY 4.0
+% (layout from the HowToTeX.com CV template; "please keep the referal to HowToTeX.com").
+% https://www.overleaf.com/latex/templates/anti-cv/tztnqwvqsgvd
+% Changes: page size option, a normal CV (no heart-stab "rejections" key),
+% plain bullets, sections filled from the resume builder.
+\documentclass[paper=a4,fontsize=11pt]{scrartcl}
+\usepackage[english]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[protrusion=true,expansion=true]{microtype}
+\usepackage{amsmath,amsfonts,amsthm}
+\usepackage[svgnames]{xcolor}
+\usepackage[a4paper,margin=0.5in]{geometry}
+\usepackage{url}
+\usepackage{kpfonts}
+\usepackage{enumitem}
+\setlist[itemize]{itemsep=1pt, topsep=3pt}
+\usepackage[colorlinks=true,urlcolor=purple]{hyperref}
+\frenchspacing
+\pagestyle{empty}
+\usepackage{sectsty}
+\sectionfont{%
+	\usefont{OT1}{phv}{b}{n}%
+	\sectionrule{0pt}{0pt}{-5pt}{3pt}}
+\newlength{\spacebox}
+\settowidth{\spacebox}{8888888888}
+\newcommand{\sepspace}{\vspace*{0.5em}}
+\newcommand{\NewPart}[1]{\section*{\uppercase{#1}}}
+\newcommand{\SkillsEntry}[2]{%
+		\noindent\hangindent=2em\hangafter=0
+		\parbox[t]{\spacebox}{\raggedright\textit{#1}}%
+		\hspace{1.5em}\parbox[t]{\dimexpr\linewidth-\spacebox-3.5em}{#2}\par\vspace{2pt}}
+% Long headings wrap instead of running off the page (added by jobseekerapp.com).
+\newdimen\jswa\newdimen\jswb\newdimen\jswc\newdimen\jsnat\newdimen\jsbud\def\jstw{\linewidth}
+\newcommand\jsmax[2]{\settowidth\jsnat{#2}\ifdim\jsnat>#1#1=\jsnat\fi}
+\newcommand\jsfit[3]{\jswa=0pt\jswb=0pt\jswc=0pt\jsmax\jswa{#1}\jsmax\jswb{#2}\jsmax\jswc{#3}\jsshare}
+\newcommand\jsfitii[4]{\jswa=0pt\jswb=0pt\jswc=0pt\jsmax\jswa{#1}\jsmax\jswc{#2}\jsmax\jswa{#3}\jsmax\jswc{#4}\jsshare}
+\newcommand\jsshare{\jsbud=\dimexpr\jstw-2\tabcolsep-2pt\relax
+\ifdim\dimexpr\jswa+\jswb+\jswc\relax>\jsbud
+\jsnat=\dimexpr\jsbud-\jswa-\jswb\relax\ifdim\jsnat<0.3\jsbud\jsnat=0.3\jsbud\fi
+\ifdim\jswc>\jsnat\jswc=\jsnat\fi
+\jsbud=\dimexpr\jsbud-\jswc\relax
+\ifdim\dimexpr\jswa+\jswb\relax>\jsbud
+\ifdim\jswb<0.5\jsbud\jswa=\dimexpr\jsbud-\jswb\relax
+\else\ifdim\jswa<0.5\jsbud\jswb=\dimexpr\jsbud-\jswa\relax
+\else\jswa=0.5\jsbud\jswb=0.5\jsbud\fi\fi\fi\fi
+\global\jswa=\jswa\global\jswb=\jswb\global\jswc=\jswc\relax}
+\newcommand\jscell[3]{\settowidth\jsnat{#3}\ifdim\jsnat>\dimexpr#1+0.1pt\relax\parbox[t]{#1}{#2#3}\else#3\fi}
+
+\begin{document}
+
+\def\jstw{\dimexpr\linewidth-\parindent\relax}\jsfit{{\Huge \usefont{OT1}{phv}{m}{n} \textbf{Aarav Sharma}}}{}{{\large \usefont{OT1}{phv}{m}{n} +91 98765 43210\hspace{25pt}\href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}}}\jscell\jswa\raggedright{{\Huge \usefont{OT1}{phv}{m}{n} \textbf{Aarav Sharma}}}\hfill\jscell\jswc\raggedleft{{\large \usefont{OT1}{phv}{m}{n} +91 98765 43210\hspace{25pt}\href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}}}
+
+\jsfit{{\large \usefont{OT1}{phv}{m}{n} \textit{Data Analyst \hspace{25pt}Pune, India}}}{}{{\large \usefont{OT1}{phv}{m}{n} \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example}\hspace{25pt}\href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}}}\jscell\jswa\raggedright{{\large \usefont{OT1}{phv}{m}{n} \textit{Data Analyst \hspace{25pt}Pune, India}}}\hfill\jscell\jswc\raggedleft{{\large \usefont{OT1}{phv}{m}{n} \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example}\hspace{25pt}\href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}}}
+\par \normalsize \normalfont
+
+\sepspace
+
+\NewPart{Profile}
+
+Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+
+\NewPart{Work Experience}
+
+\noindent\textbf{Data Analyst}, Brightline Retail, Pune \hfill Jun 2023 -- Present
+\begin{itemize}
+\item Built Power BI dashboards used by 40 store managers every week.
+\item Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+\item Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+\end{itemize}
+\noindent\textbf{Data Analyst Intern}, Northwind Analytics, Pune \hfill Jan 2023 -- May 2023
+\begin{itemize}
+\item Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+\end{itemize}
+
+\NewPart{Projects}
+
+\noindent\textbf{Sales Forecast} \textit{(Python, pandas, Prophet)} \quad \href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast} \hfill 2024
+\begin{itemize}
+\item Forecast weekly store sales within 6\% error for 60 stores.
+\end{itemize}
+
+\NewPart{Education}
+
+\noindent\textbf{B.Com}, Savitribai Phule Pune University, Pune \hfill 2019 -- 2022\\
+Google Data Analytics Certificate (2023)\par\vspace{4pt}
+
+\NewPart{Skills}
+
+\SkillsEntry{Data}{SQL, Excel, Power BI, Python, pandas}
+\SkillsEntry{Business}{Retail KPIs, reporting, stakeholder communication}
+
+\NewPart{Achievements}
+
+\begin{itemize}
+\item Employee of the quarter, Brightline Retail (Q2 2024)
+\end{itemize}
+
+\end{document}
+

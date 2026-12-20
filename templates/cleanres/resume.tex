@@ -1,0 +1,88 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Clean Resume” by Vinayak Sharma (CC BY 4.0). Adapted: one file, sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "Clean Resume" by Vinayak Sharma on Overleaf, CC BY 4.0
+% https://www.overleaf.com/latex/templates/clean-resume/xnndrgfhyjzg
+% Changes: page size option, one file instead of subfiles, contact line wraps,
+% links without coloured boxes, no paragraph indent, sections filled from the
+% resume builder.
+\documentclass{article}
+\usepackage{calc}
+\usepackage[a4paper,top=0.5in,bottom=0.63in,right=0.75in,left=0.75in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage[T1]{fontenc}
+\setlength{\parindent}{0pt}
+\setlist[enumerate]{topsep=0pt}
+\setlist[itemize]{noitemsep,topsep=0pt}
+\newlength{\remaining}
+\renewcommand{\section}[1]{%
+  \vspace{0.4em}\setlength{\remaining}{\textwidth-\widthof{\uppercase{#1}}}
+    \noindent\underline{\fontsize{9}{15}\bfseries\uppercase{#1}\hspace*{\remaining}} \\
+}
+\renewcommand{\subsection}[3]{
+    \noindent\textbf{#1} | \emph{#2} \hfill #3
+}
+\pagenumbering{gobble}
+\begin{document}
+    \fontencoding{T1}
+    \fontfamily{phv}
+    \fontsize{9}{15}
+    \selectfont
+
+    \begin{center}
+        {\Huge\bfseries Aarav Sharma}\\[2pt]
+        {\large Data Analyst}\\[6pt]
+        +91 98765 43210 $\bullet$
+        \href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com} $\bullet$
+        Pune, India $\bullet$
+        \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} $\bullet$
+        \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}
+    \end{center}
+    \vspace{-0.75em}
+
+    \section{Summary}
+
+    Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+
+    \section{Education}
+
+    \subsection{Savitribai Phule Pune University, Pune}{B.Com}{2019 -- 2022}\\
+    Google Data Analytics Certificate (2023)
+
+    \section{Work Experience}
+
+    \subsection{Data Analyst}{Brightline Retail, Pune}{Jun 2023 -- Present}
+    \begin{itemize}
+        \item Built Power BI dashboards used by 40 store managers every week.
+        \item Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+        \item Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+    \end{itemize}
+    \subsection{Data Analyst Intern}{Northwind Analytics, Pune}{Jan 2023 -- May 2023}
+    \begin{itemize}
+        \item Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+    \end{itemize}
+
+    \section{Projects}
+
+    \subsection{Sales Forecast}{Python, pandas, Prophet}{2024}\\
+    \href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}
+    \begin{itemize}
+        \item Forecast weekly store sales within 6\% error for 60 stores.
+    \end{itemize}
+
+    \section{Skills}
+
+    \begin{itemize}
+        \item \textbf{Data:} SQL, Excel, Power BI, Python, pandas
+        \item \textbf{Business:} Retail KPIs, reporting, stakeholder communication
+    \end{itemize}
+
+    \section{Awards}
+
+    \begin{itemize}
+        \item Employee of the quarter, Brightline Retail (Q2 2024)
+    \end{itemize}
+
+\end{document}
+

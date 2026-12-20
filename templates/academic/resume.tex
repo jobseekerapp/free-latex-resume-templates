@@ -1,0 +1,86 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Academic CV template” by Sara Venkatraman (CC BY 4.0). Adapted: sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "Academic CV template" by Sara Venkatraman on Overleaf, CC BY 4.0
+% https://www.overleaf.com/latex/templates/academic-cv-template/vqghvksnqdhv
+% Changes: page size option, the text column fills the page width, a slightly
+% wider date column and tighter rows, sections
+% filled from the resume builder.
+\documentclass[a4paper, 11pt]{article}
+\usepackage{hyperref, enumitem, longtable, amsmath, array, calc}
+\usepackage[a4paper, left=0.7in, right=0.8in, bottom=.8in, top=0.8in, headsep=0in, footskip=.2in]{geometry}
+\renewcommand{\baselinestretch}{1.2}
+\usepackage[dvipsnames]{xcolor}
+\hypersetup{colorlinks=true, linkcolor=MidnightBlue, urlcolor=MidnightBlue}
+\usepackage{libertine}
+\usepackage[libertine]{newtxmath}
+\pagenumbering{gobble}
+\setlist[itemize]{leftmargin=1.2em, noitemsep, topsep=0pt, partopsep=0pt}
+\newcommand{\headingfont}{\Large\color{OliveGreen}}
+\newlength{\maincol}
+\setlength{\maincol}{\textwidth-1.15in-40pt}
+\newcolumntype{R}{>{\raggedleft}p{1.15in}}
+\newenvironment{SectionTable}[1]{
+	\renewcommand*{\arraystretch}{1.45}
+	\setlength{\tabcolsep}{10pt}
+	\begin{longtable}{Rp{\maincol}} & #1 \\}
+{\end{longtable}\vspace{-.3cm}}
+\newenvironment{SectionTableSingleSpace}[1]{
+	\renewcommand*{\arraystretch}{1.2}
+	\setlength{\tabcolsep}{10pt}
+	\begin{longtable}{Rp{\maincol}} & #1 \\[0.6em]}
+{\end{longtable}\vspace{-.3cm}}
+\begin{document}
+
+\begin{SectionTable}{\Huge Aarav Sharma} &
+\textit{Data Analyst} \newline
+\href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com} $\;\boldsymbol{\cdot}\;$
++91 98765 43210 \newline
+Pune, India $\;\boldsymbol{\cdot}\;$
+\href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} $\;\boldsymbol{\cdot}\;$
+\href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}
+\end{SectionTable}
+
+\begin{SectionTable}{\headingfont Profile}
+& Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+\end{SectionTable}
+
+\begin{SectionTable}{\headingfont Education}
+2019 -- 2022 &
+\textbf{Savitribai Phule Pune University} -- Pune \newline
+B.Com \newline
+\textit{Google Data Analytics Certificate (2023)} \\
+\end{SectionTable}
+
+\begin{SectionTable}{\headingfont Experience}
+Jun 2023 -- Present &
+\textbf{Brightline Retail (Data Analyst)} -- Pune \newline
+\textbullet\ Built Power BI dashboards used by 40 store managers every week. \newline
+\textbullet\ Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month. \newline
+\textbullet\ Automated the weekly sales report in Python and pandas, cutting it from two days to two hours. \\
+Jan 2023 -- May 2023 &
+\textbf{Northwind Analytics (Data Analyst Intern)} -- Pune \newline
+\textbullet\ Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates. \\
+\end{SectionTable}
+
+\begin{SectionTable}{\headingfont Projects}
+2024 &
+\textbf{Sales Forecast} (\href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}) \newline
+\textit{Python, pandas, Prophet} \newline
+\textbullet\ Forecast weekly store sales within 6\% error for 60 stores. \\
+\end{SectionTable}
+
+\begin{SectionTableSingleSpace}{\headingfont Skills}
+Data &
+SQL, Excel, Power BI, Python, pandas \\
+Business &
+Retail KPIs, reporting, stakeholder communication \\
+\end{SectionTableSingleSpace}
+
+\begin{SectionTableSingleSpace}{\headingfont Honors and awards}
+&
+Employee of the quarter, Brightline Retail (Q2 2024) \\
+\end{SectionTableSingleSpace}
+
+\end{document}
+

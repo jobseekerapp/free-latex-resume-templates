@@ -1,0 +1,154 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “CV template Olico” by Olivier Côté (MIT licence). Adapted: skills as text instead of level bars, no QR code or date footer, sections are filled from the builder’s form.
+% Licence: MIT (https://opensource.org/license/mit)
+% Adapted from "CV template Olico" on Overleaf (The MIT License; CC BY 4.0 on Overleaf).
+% https://www.overleaf.com/latex/templates/cv-template-olico/jqnzmgpzsqtr
+% Changes: page size option, no compilation-date footer or QR code, skills as
+% text (the form has no skill levels for the bars), sections filled from the
+% resume builder.
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{xstring, xifthen}
+\usepackage[default]{gillius}
+\renewcommand*\familydefault{\sfdefault}
+\usepackage[T1]{fontenc}
+\usepackage{moresize}
+\usepackage{fontawesome5}
+\usepackage[a4paper]{geometry}
+\geometry{top=1cm, bottom=1cm, left=1cm, right=1cm}
+\pagestyle{empty}
+\usepackage{xhfill}
+\definecolor{maincol}{RGB}{227,5, 19}
+\definecolor{darkcol}{RGB}{ 70, 70, 70 }
+\definecolor{lightcol}{RGB}{220,220,220}
+\newcommand*{\vcenteredhbox}[1]{\begingroup
+\setbox0=\hbox{#1}\parbox{\wd0}{\box0}\endgroup}
+\usepackage{paracol}
+\usepackage{needspace}
+\setlength{\parindent}{0mm}
+\usepackage{array}
+\usepackage{tikz}
+\usepackage{color}
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=*, noitemsep, topsep=2pt}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\mpwidth}{\linewidth-\fboxsep-\fboxsep}
+\newcommand{\cvtext}[1] {
+	\begin{tabular*}{1\mpwidth}{p{\dimexpr(\mpwidth)-2\tabcolsep\relax}}
+		\parbox{\dimexpr(\mpwidth)-2\tabcolsep\relax}{#1}
+	\end{tabular*}
+}
+\newcommand{\icon}[3] {
+ \makebox(#2, #2){\textcolor{maincol}{\faIcon{#1}}}
+}
+\newcommand{\icontext}[4]{
+ \vcenteredhbox{\icon{#1}{#2}{#3}}  \hspace{2pt}  \parbox[t]{\dimexpr\linewidth-#2pt-12pt\relax}{\raggedright\textcolor{#4}{#3}}
+}
+\newcommand{\cvsection}[1] {
+ \needspace{5\baselineskip}\vspace{6pt}
+ \cvtext{
+  \textbf{\LARGE{\textcolor{darkcol}{\uppercase{#1}}}}\\[-4pt]
+  \textcolor{maincol}{ \rule{0.15\textwidth}{2pt}}  \\
+    }
+ \par
+}
+\newcommand{\cvskilltext}[2] {
+ \cvtext{\raggedright\textcolor{black}{\textbf{#1}}\\ \textcolor{maincol}{#2}}\\[4pt]
+}
+\newcommand{\cvevent}[5] {
+ \parbox{\mpwidth}{
+  \begin{tabular*}{1\mpwidth}{p{\dimexpr(\mpwidth)-(0.26\mpwidth)-2\fboxsep-4\tabcolsep\relax}  r}
+    \textcolor{black}{\textbf{#2}} \xrfill[.5ex]{2pt}[lightcol] & \colorbox{maincol}{\parbox[t]{0.26\mpwidth}{\centering\textcolor{white}{\small #1}}} \\
+   \textcolor{maincol}{\textbf{#3}} & \\
+  \end{tabular*}\\[5pt]
+  \ifthenelse{\isempty{#4}}{}{
+   \cvtext{#4}\\
+  }
+ }
+ #5
+ \par\vspace{6pt}
+}
+\begin{document}
+\columnratio{0.4, 0.6}
+\setlength{\columnsep}{2.2em}
+\setlength{\columnseprule}{4pt}
+\colseprulecolor{lightcol}
+
+\fcolorbox{white}{lightcol!50}{\begin{minipage}[c][2.2cm][c]{1\mpwidth}
+ \begin {center}
+  \HUGE{ \textbf{ \textcolor{darkcol}{ \MakeUppercase{Aarav Sharma} } } } \\[-0.96em]
+  \textcolor{darkcol}{ \rule{0.1\textwidth}{1.25pt} } \\[4pt]
+  \large{ \textcolor{darkcol} {Data Analyst} }
+ \end {center}
+\end{minipage}} \\[4pt]
+
+\begin{paracol}{2}
+\begin{leftcolumn}
+\cvsection{Contact}
+\icontext{map-marker-alt}{12}{Pune, India}{black}\\[6pt]
+\icontext{phone-alt}{12}{+91 98765 43210}{black}\\[6pt]
+\icontext{envelope}{12}{\href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}}{black}\\[6pt]
+\icontext{linkedin}{12}{\href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example}}{black}\\[6pt]
+\icontext{github}{12}{\href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}}{black}
+\end{leftcolumn}
+\begin{rightcolumn}
+\cvsection{Skills}
+\cvskilltext{Data}{SQL, Excel, Power BI, Python, pandas}
+\cvskilltext{Business}{Retail KPIs, reporting, stakeholder communication}
+\end{rightcolumn}
+\end{paracol}
+\vspace{6pt}
+
+\cvsection{Profile}
+
+\cvtext{Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.}\\[6pt]
+
+\cvsection{Work experience}
+
+\cvevent
+ {Jun 2023 -- Present}
+ {Data Analyst}
+ {Brightline Retail, Pune}
+ {}
+ {\begin{itemize}
+\item Built Power BI dashboards used by 40 store managers every week.
+\item Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+\item Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+\end{itemize}}
+\cvevent
+ {Jan 2023 -- May 2023}
+ {Data Analyst Intern}
+ {Northwind Analytics, Pune}
+ {}
+ {\begin{itemize}
+\item Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+\end{itemize}}
+
+\cvsection{Projects}
+
+\cvevent
+ {2024}
+ {Sales Forecast}
+ {Python, pandas, Prophet}
+ {\href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}}
+ {\begin{itemize}
+\item Forecast weekly store sales within 6\% error for 60 stores.
+\end{itemize}}
+
+\cvsection{Education}
+
+\cvevent
+ {2019 -- 2022}
+ {B.Com}
+ {Savitribai Phule Pune University, Pune}
+ {Google Data Analytics Certificate (2023)}
+ {}
+
+\cvsection{Awards}
+
+\begin{itemize}
+\item Employee of the quarter, Brightline Retail (Q2 2024)
+\end{itemize}
+
+\end{document}
+

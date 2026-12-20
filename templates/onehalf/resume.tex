@@ -1,0 +1,172 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “1.5 column CV” by qwhxm (CC BY 4.0). Adapted: the Roboto package for pdfLaTeX instead of fontspec, Font Awesome icons instead of icon images, no photo, sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "1.5 column CV" by qwhxm on Overleaf, CC BY 4.0
+% https://www.overleaf.com/latex/templates/1-dot-5-column-cv/
+% Changes: page size option, pdfLaTeX with the Roboto package (same typeface)
+% instead of fontspec, Font Awesome icons instead of icon images, no photo,
+% sections filled from the resume builder.
+\documentclass[10pt]{article}
+\usepackage[british]{babel}
+\usepackage{calc}
+\usepackage{enumitem}
+\usepackage[T1]{fontenc}
+\usepackage[sfdefault,light]{roboto}
+\usepackage[a4paper,left=15mm,right=15mm,top=15mm,bottom=15mm]{geometry}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage[hidelinks]{hyperref}
+\newlength{\cvcolumngapwidth}
+\setlength{\cvcolumngapwidth}{3.5mm}
+\newlength{\cvleftcolumnwidth}
+\setlength{\cvleftcolumnwidth}{44.5mm}
+\newlength{\cvrightcolumnwidth}
+\setlength{\cvrightcolumnwidth}{\textwidth-\cvleftcolumnwidth-\cvcolumngapwidth}
+\setlength{\parindent}{0mm}
+\newcommand{\cvnamefont}{\fontseries{medium}\selectfont}
+\newcommand{\cvsectionfont}{\fontseries{medium}\selectfont}
+\newcommand{\cvtitlefont}{\fontseries{regular}\selectfont}
+\newcommand{\cvdurationfont}{\fontseries{light}\itshape}
+\newcommand{\cvheadingfont}{\fontseries{regular}\selectfont}
+\newcommand{\cvnamestyle}[1]{{\Large\cvnamefont #1}}
+\newcommand{\cvsectionstyle}[1]{{\normalsize\cvsectionfont #1}}
+\newcommand{\cvtitlestyle}[1]{{\large\cvtitlefont #1}}
+\newcommand{\cvdurationstyle}[1]{{\small\cvdurationfont #1}}
+\newcommand{\cvheadingstyle}[1]{{\normalsize\cvheadingfont #1}}
+\newlength{\cvafteritemskipamount}
+\setlength{\cvafteritemskipamount}{5mm plus 1.25mm minus 1.25mm}
+\newlength{\cvaftersectionskipamount}
+\setlength{\cvaftersectionskipamount}{2mm plus 0.5mm minus 0.5mm}
+\newlength{\cvafternameskipamount}
+\setlength{\cvafternameskipamount}{3mm plus 0.75mm minus 0.75mm}
+\newlength{\cvafterpersonalinfolineskipamount}
+\setlength{\cvafterpersonalinfolineskipamount}{2mm plus 0.5mm minus 0.5mm}
+\newlength{\cvaftertitleskipamount}
+\setlength{\cvaftertitleskipamount}{1mm plus 0.25mm minus 0.25mm}
+\newlength{\cvparskip}
+\setlength{\cvparskip}{0.5mm plus 0.125mm minus 0.125mm}
+\setlist{parsep=0mm,topsep=0mm,partopsep=0mm,itemsep=\cvparskip}
+\newcommand{\cvpersonalinfo}[2]{
+    \begin{minipage}[t]{\cvleftcolumnwidth}
+        \vspace{0mm}
+        \raggedleft #1
+    \end{minipage}%
+    \hspace{\cvcolumngapwidth}%
+    \begin{minipage}[t]{\cvrightcolumnwidth}
+        \vspace{0mm}
+        #2
+    \end{minipage}\par
+    \vspace{\cvafteritemskipamount}
+}
+\newcommand{\cvname}[1]{
+    \cvnamestyle{#1}\par
+    \vspace{\cvafternameskipamount}
+}
+\newcommand{\cvpersonalinfolinewithicon}[2]{
+    \makebox[5mm][l]{#1}#2\par
+    \vspace{\cvafterpersonalinfolineskipamount}
+}
+\newcommand{\cvsection}[1]{
+    \begin{minipage}[t]{\cvleftcolumnwidth}
+        \raggedleft\cvsectionstyle{#1}
+    \end{minipage}%
+    \hspace{\cvcolumngapwidth}%
+    \begin{minipage}[t]{\cvrightcolumnwidth}
+        \rule{\cvrightcolumnwidth}{0.3mm}
+    \end{minipage}\par
+    \vspace{\cvaftersectionskipamount}
+}
+\newcommand{\cvitem}[2]{
+    \begin{minipage}[t]{\cvleftcolumnwidth}
+        \raggedleft #1
+    \end{minipage}%
+    \hspace{\cvcolumngapwidth}%
+    \begin{minipage}[t]{\cvrightcolumnwidth}
+        \setlength{\parskip}{\cvparskip} #2
+    \end{minipage}\par
+    \vspace{\cvafteritemskipamount}
+}
+\newcommand{\cvtitle}[1]{
+    \cvtitlestyle{#1}\par
+    \vspace{\cvaftertitleskipamount}
+    \vspace{-\cvparskip}
+}
+\pagestyle{empty}
+\begin{document}
+
+\cvpersonalinfo{\cvheadingstyle{Data Analyst}}{
+    \cvname{Aarav Sharma}
+    \cvpersonalinfolinewithicon{\faIcon{map-marker-alt}}{Pune, India}
+    \cvpersonalinfolinewithicon{\faIcon{phone}}{+91 98765 43210}
+    \cvpersonalinfolinewithicon{\faIcon{envelope}}{\href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}}
+    \cvpersonalinfolinewithicon{\faIcon{linkedin}}{\href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example}}
+    \cvpersonalinfolinewithicon{\faIcon{github}}{\href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}}
+}
+
+\cvsection{PROFILE}
+
+\cvitem{\mbox{}}{Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.}
+
+\cvsection{WORK EXPERIENCE}
+
+\cvitem{
+    \cvdurationstyle{Jun 2023 -- Present}
+}{
+    \cvtitle{Data Analyst}
+    Brightline Retail, Pune
+    \begin{itemize}[leftmargin=*]
+        \item Built Power BI dashboards used by 40 store managers every week.
+        \item Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+        \item Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+    \end{itemize}
+}
+\cvitem{
+    \cvdurationstyle{Jan 2023 -- May 2023}
+}{
+    \cvtitle{Data Analyst Intern}
+    Northwind Analytics, Pune
+    \begin{itemize}[leftmargin=*]
+        \item Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+    \end{itemize}
+}
+
+\cvsection{PROJECTS}
+
+\cvitem{
+    \cvdurationstyle{2024}
+}{
+    \cvtitle{Sales Forecast}
+    Python, pandas, Prophet -- \href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}
+    \begin{itemize}[leftmargin=*]
+        \item Forecast weekly store sales within 6\% error for 60 stores.
+    \end{itemize}
+}
+
+\cvsection{EDUCATION}
+
+\cvitem{
+    \cvdurationstyle{2019 -- 2022}
+}{
+    \cvtitle{B.Com}
+    Savitribai Phule Pune University, Pune
+    \begin{itemize}[leftmargin=*]
+        \item Google Data Analytics Certificate (2023)
+    \end{itemize}
+}
+
+\cvsection{SKILLS}
+
+\cvitem{\cvheadingstyle{Data}}{SQL, Excel, Power BI, Python, pandas}
+\cvitem{\cvheadingstyle{Business}}{Retail KPIs, reporting, stakeholder communication}
+
+\cvsection{AWARDS}
+
+\cvitem{\mbox{}}{
+    \begin{itemize}[leftmargin=*]
+        \item Employee of the quarter, Brightline Retail (Q2 2024)
+    \end{itemize}
+}
+
+\end{document}
+

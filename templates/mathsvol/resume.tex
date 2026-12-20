@@ -1,0 +1,114 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Maths Volunteers” resume by the Maths Volunteers Team (CC BY 4.0). Adapted: Fira Sans instead of Inter, sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "Maths Volunteers" resume by the Maths Volunteers Team on Overleaf, CC BY 4.0
+% https://www.overleaf.com/latex/templates/maths-volunteers/fgfrfcjgrxhj
+% Changes: page size option, Fira Sans instead of Inter (not available here),
+% unnumbered starred headings, sections filled from the resume builder.
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[sfdefault]{FiraSans}
+\usepackage{geometry}
+\geometry{
+    a4paper,
+    top=1.8cm,
+    bottom=1.5cm,
+    left=2.5cm,
+    right=2.5cm
+}
+\pdfgentounicode=1
+\usepackage{enumitem}
+\setlist[itemize]{
+    noitemsep,
+    left=2em
+}
+\usepackage[dvipsnames]{xcolor}
+\colorlet{icnclr}{gray}
+\usepackage{titlesec}
+\titlespacing{\subsection}{0pt}{*0}{*0}
+\titlespacing{\subsubsection}{0pt}{*0}{*0}
+\titleformat{\section}{\color{Sepia}\large\bfseries\uppercase}{}{}{\ruleafter}[\global\RemVStrue]
+\titleformat{\subsection}{\bfseries}{}{}{\rvs}
+\titleformat{\subsubsection}{\color{gray}\bfseries\raggedright}{}{}{}
+\usepackage{xhfill}
+\newcommand\ruleafter[1]{#1~\xrfill[.5ex]{1pt}[gray]}
+\newif\ifRemVS
+\newcommand{\rvs}{
+    \ifRemVS
+        \vspace{-1.5ex}
+    \fi
+    \global\RemVSfalse
+}
+\usepackage{fontawesome5}
+\usepackage{amssymb}
+\usepackage[bookmarks=false]{hyperref}
+\hypersetup{
+    colorlinks=true,
+    urlcolor=Sepia,
+}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+
+\begin{center}
+    {\fontsize{28}{28}\selectfont Aarav Sharma} \\ \medskip
+    {\large Data Analyst} \\ \medskip
+    {\color{icnclr}\faMapMarker} Pune, India \quad
+    {\color{icnclr}\faEnvelope[regular]} \href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com} \quad
+    {\color{icnclr}\faIcon{mobile-alt}} +91 98765 43210 \quad
+    {\color{icnclr}\faLinkedin} \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} \quad
+    {\color{icnclr}\faGithub} \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}
+\end{center}
+
+\section*{About me}
+
+Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+
+\section*{Experience}
+
+\subsection*{Data Analyst\hfill \normalfont Jun 2023 -- Present}
+\subsubsection*{Brightline Retail, Pune}
+\begin{itemize}
+    \item[\checkmark] Built Power BI dashboards used by 40 store managers every week.
+    \item[\checkmark] Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+    \item[\checkmark] Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+\end{itemize}
+\subsection*{Data Analyst Intern\hfill \normalfont Jan 2023 -- May 2023}
+\subsubsection*{Northwind Analytics, Pune}
+\begin{itemize}
+    \item[\checkmark] Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+\end{itemize}
+
+\section*{Projects}
+
+\subsection*{Sales Forecast\hfill \normalfont 2024}
+\subsubsection*{Python, pandas, Prophet -- \href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}}
+\begin{itemize}
+    \item[\checkmark] Forecast weekly store sales within 6\% error for 60 stores.
+\end{itemize}
+
+\section*{Education}
+
+\subsection*{B.Com\hfill \normalfont 2019 -- 2022}
+\subsubsection*{Savitribai Phule Pune University, Pune}
+\begin{itemize}
+    \item[\checkmark] Google Data Analytics Certificate (2023)
+\end{itemize}
+
+\section*{Skills}
+
+\subsection*{Data}
+SQL, Excel, Power BI, Python, pandas\par
+\subsection*{Business}
+Retail KPIs, reporting, stakeholder communication\par
+
+\section*{Achievements}
+
+
+\begin{itemize}
+    \item[\checkmark] Employee of the quarter, Brightline Retail (Q2 2024)
+\end{itemize}
+
+\end{document}
+

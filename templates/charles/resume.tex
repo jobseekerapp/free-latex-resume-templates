@@ -1,0 +1,144 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Charles’s CV Template” by Charles Rambo (MIT), based on sb2nov/resume and Jake’s Resume. Adapted: no photo, sections are filled from the builder’s form.
+% Licence: MIT (https://opensource.org/license/mit)
+%------------------------------------------------------------------------------
+% CV in Latex
+% Author : Charles Rambo
+% Based off of: https://github.com/sb2nov/resume and Jake's Resume on Overleaf
+% Most recently updated version may be found at https://github.com/fizixmastr
+% License : MIT
+% https://www.overleaf.com/latex/templates/charless-cv-template/mnhkbhwyytfv
+% Changes: page size option, no photo, comments removed, sections filled from
+% the resume builder.
+%------------------------------------------------------------------------------
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage{palatino}
+\addtolength{\oddsidemargin}{-1cm}
+\addtolength{\evensidemargin}{-1cm}
+\addtolength{\textwidth}{2cm}
+\addtolength{\topmargin}{-1cm}
+\addtolength{\textheight}{2cm}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0cm}
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\pdfgentounicode=1
+\newcommand{\CVItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+\newcommand{\CVSubheading}[4]{
+  \vspace{-2pt}\item
+    \def\jstw{0.97\textwidth}\jsfitii{\textbf{#1}}{#2}{\small#3}{\small #4}%
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \jscell\jswa\raggedright{\textbf{#1}} & \jscell\jswc\raggedleft{#2} \\
+      \jscell\jswa\raggedright{\small#3} & \jscell\jswc\raggedleft{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\CVSubItem}[1]{\CVItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\CVSubHeadingListStart}{\begin{itemize}[leftmargin=0.5cm, label={}]}
+\newcommand{\CVSubHeadingListEnd}{\end{itemize}}
+\newcommand{\CVItemListStart}{\begin{itemize}}
+\newcommand{\CVItemListEnd}{\end{itemize}\vspace{-5pt}}
+% Long headings wrap instead of running off the page (added by jobseekerapp.com).
+\newdimen\jswa\newdimen\jswb\newdimen\jswc\newdimen\jsnat\newdimen\jsbud\def\jstw{\linewidth}
+\newcommand\jsmax[2]{\settowidth\jsnat{#2}\ifdim\jsnat>#1#1=\jsnat\fi}
+\newcommand\jsfit[3]{\jswa=0pt\jswb=0pt\jswc=0pt\jsmax\jswa{#1}\jsmax\jswb{#2}\jsmax\jswc{#3}\jsshare}
+\newcommand\jsfitii[4]{\jswa=0pt\jswb=0pt\jswc=0pt\jsmax\jswa{#1}\jsmax\jswc{#2}\jsmax\jswa{#3}\jsmax\jswc{#4}\jsshare}
+\newcommand\jsshare{\jsbud=\dimexpr\jstw-2\tabcolsep-2pt\relax
+\ifdim\dimexpr\jswa+\jswb+\jswc\relax>\jsbud
+\jsnat=\dimexpr\jsbud-\jswa-\jswb\relax\ifdim\jsnat<0.3\jsbud\jsnat=0.3\jsbud\fi
+\ifdim\jswc>\jsnat\jswc=\jsnat\fi
+\jsbud=\dimexpr\jsbud-\jswc\relax
+\ifdim\dimexpr\jswa+\jswb\relax>\jsbud
+\ifdim\jswb<0.5\jsbud\jswa=\dimexpr\jsbud-\jswb\relax
+\else\ifdim\jswa<0.5\jsbud\jswb=\dimexpr\jsbud-\jswa\relax
+\else\jswa=0.5\jsbud\jswb=0.5\jsbud\fi\fi\fi\fi
+\global\jswa=\jswa\global\jswb=\jswb\global\jswc=\jswc\relax}
+\newcommand\jscell[3]{\settowidth\jsnat{#3}\ifdim\jsnat>\dimexpr#1+0.1pt\relax\parbox[t]{#1}{#2#3}\else#3\fi}
+
+\begin{document}
+
+\begin{minipage}[c]{0.55\textwidth}\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000
+    \textbf{\Huge \scshape{Aarav Sharma}} \\ \vspace{1pt}
+    \emph{Data Analyst}
+\end{minipage}\hfill\vline\hfill
+\begin{minipage}[c]{0.4\textwidth}
+    \small{+91 98765 43210} \\
+    \small{Pune, India} \\
+    \href{mailto:aarav.sharma@example.com}{\underline{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}} \\
+    \href{https://linkedin.com/in/aarav-example}{\underline{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example}} \\
+    \href{https://github.com/aarav-example}{\underline{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}}
+\end{minipage}
+
+\section{Summary}
+
+\small{Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.}
+
+\section{Education}
+  \CVSubHeadingListStart
+    \CVSubheading
+      {B.Com}{2019 -- 2022}
+      {Savitribai Phule Pune University}{Pune}
+      \CVItemListStart
+        \CVItem{Google Data Analytics Certificate (2023)}
+      \CVItemListEnd
+  \CVSubHeadingListEnd
+
+\section{Work Experience}
+  \CVSubHeadingListStart
+    \CVSubheading
+      {Data Analyst}{Jun 2023 -- Present}
+      {Brightline Retail}{Pune}
+      \CVItemListStart
+        \CVItem{Built Power BI dashboards used by 40 store managers every week.}
+        \CVItem{Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.}
+        \CVItem{Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.}
+      \CVItemListEnd
+    \CVSubheading
+      {Data Analyst Intern}{Jan 2023 -- May 2023}
+      {Northwind Analytics}{Pune}
+      \CVItemListStart
+        \CVItem{Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.}
+      \CVItemListEnd
+  \CVSubHeadingListEnd
+
+\section{Projects}
+  \CVSubHeadingListStart
+    \CVSubheading
+      {{Sales Forecast} $|$ \emph{\small{Python, pandas, Prophet}}}{2024}
+      {\href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}}{}
+      \CVItemListStart
+        \CVItem{Forecast weekly store sales within 6\% error for 60 stores.}
+      \CVItemListEnd
+  \CVSubHeadingListEnd
+
+\section{Skills}
+  \CVSubHeadingListStart
+    \item \small{\textbf{Data}: SQL, Excel, Power BI, Python, pandas \\
+    \textbf{Business}: Retail KPIs, reporting, stakeholder communication}
+  \CVSubHeadingListEnd
+
+\section{Honors and Awards}
+      \CVItemListStart
+        \CVItem{Employee of the quarter, Brightline Retail (Q2 2024)}
+      \CVItemListEnd
+
+\end{document}
+

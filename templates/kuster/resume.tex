@@ -1,0 +1,133 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Jan Küster’s Modern CV”, Copyright (c) 2015 Jan Küster (MIT). Adapted: no photo, sections are filled from the builder’s form.
+% Licence: MIT (https://opensource.org/license/mit)
+%-----------------------------------------------------------------------------
+% Adapted from "Jan Küster's Modern CV", Copyright (c) 2015 Jan Küster, MIT License
+% https://www.overleaf.com/latex/templates/jan-kusters-modern-cv/kbfxhgjtxhgh
+% Permission is hereby granted, free of charge, to any person obtaining a copy
+% of this software and associated documentation files (the "Software"), to deal
+% in the Software without restriction, including without limitation the rights
+% to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+% copies of the Software, subject to the copyright notice and this permission
+% notice being included in all copies. THE SOFTWARE IS PROVIDED "AS IS",
+% WITHOUT WARRANTY OF ANY KIND.
+% Changes: page size option, no photo, entries take any number of bullets,
+% dates and places may wrap, sections filled from the resume builder.
+%-----------------------------------------------------------------------------
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{xifthen}
+\usepackage[default]{raleway}
+\renewcommand*\familydefault{\sfdefault}
+\usepackage[T1]{fontenc}
+\usepackage{moresize}
+\usepackage[a4paper]{geometry}
+\geometry{top=1.75cm, bottom=1cm, left=1.5cm, right=1.5cm}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\setlength{\headheight}{-5pt}
+\lhead{}
+\chead{\small{Aarav Sharma  $\cdot$  Data Analyst  $\cdot$  Pune, India  $\cdot$  \textcolor{sectcol}{\textbf{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}}  $\cdot$  +91 98765 43210}}
+\rhead{}
+\setlength{\parindent}{0mm}
+\usepackage{multicol}
+\usepackage{multirow}
+\usepackage{array}
+\newcolumntype{x}[1]{>{\raggedleft\hspace{0pt}}p{#1}}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{tikz}
+\usetikzlibrary{shapes, backgrounds}
+\usepackage{color}
+\usepackage[hidelinks]{hyperref}
+\definecolor{sectcol}{RGB}{255,150,0}
+\definecolor{bgcol}{RGB}{110,110,110}
+\definecolor{softcol}{RGB}{225,225,225}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\renewcommand{\thepage}{}
+\renewcommand{\thesection}{}
+\newcommand{\tzlarrow}{(0,0) -- (0.2,0) -- (0.3,0.2) -- (0.2,0.4) -- (0,0.4) -- (0.1,0.2) -- cycle;}
+\newcommand{\larrow}[1]
+{\begin{tikzpicture}[scale=0.58]
+	 \filldraw[fill=#1!100,draw=#1!100!black]  \tzlarrow
+ \end{tikzpicture}
+}
+\newcommand{\mystrut}{\rule[-.3\baselineskip]{0pt}{\baselineskip}}
+\newcommand{\cvsection}[1]
+{
+\colorbox{sectcol}{\mystrut \makebox[\dimexpr\linewidth-2\fboxsep][l]{
+\larrow{bgcol} \hspace{-8pt} \larrow{bgcol} \hspace{-8pt} \larrow{bgcol} \textcolor{white}{\textbf{#1}}\hspace{4pt}
+}}\\
+}
+\newcommand{\metasection}[2]
+{
+\begin{tabular*}{1\textwidth}{p{2.4cm} p{\dimexpr\textwidth-2.4cm-4\tabcolsep\relax}}
+\raggedright\hyphenpenalty=10000 \larrow{bgcol}	\normalsize{\textcolor{sectcol}{#1}}&#2\\[12pt]
+\end{tabular*}
+}
+% param 1: time, 2: what, 3: where, 4: rows of "& \larrow{bgcol} text\\[3pt]"
+\newcommand{\cvevent}[4]
+{
+\vspace{8pt}
+	\begin{tabular*}{1\textwidth}{>{\raggedright\hspace{0pt}}p{2.3cm}  p{\dimexpr\textwidth-6.7cm-6\tabcolsep\relax} x{4.4cm}}
+ \textcolor{bgcol}{#1}& \textbf{#2} & \textcolor{sectcol}{#3}\\[-4pt]
+	\end{tabular*}
+
+\textcolor{softcol}{\hrule}
+\vspace{3pt}
+	\begin{tabular*}{1\textwidth}{p{2.3cm} p{\dimexpr\textwidth-2.3cm-4\tabcolsep\relax}}
+#4
+	\end{tabular*}
+}
+\begin{document}
+\pagestyle{fancy}
+\vspace{-20.55pt}
+
+\makebox[{\dimexpr\linewidth-\parindent}][l]{\hspace{-0.25\linewidth}\colorbox{bgcol}{\makebox[1.5\linewidth][c]{\HUGE{\textcolor{white}{\textsc{Aarav Sharma}} } \textcolor{sectcol}{\rule[-1mm]{1mm}{0.9cm}} \HUGE{\textcolor{white}{\textsc{Resume}} } }}}
+
+\vspace{12pt}
+
+\metasection{Data:}{SQL, Excel, Power BI, Python, pandas}
+
+\metasection{Business:}{Retail KPIs, reporting, stakeholder communication}
+
+\metasection{Links:}{\href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} $\cdot$ \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}}
+
+\cvsection{Summary}
+
+Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.\\[-2pt]
+
+\cvsection{Experience}
+
+\cvevent{Jun 2023 -- Present}{Data Analyst}{Brightline Retail, Pune}{
+&	\larrow{bgcol}  Built Power BI dashboards used by 40 store managers every week.\\[3pt]
+&	\larrow{bgcol}  Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.\\[3pt]
+&	\larrow{bgcol}  Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.\\[3pt]
+}
+
+\cvevent{Jan 2023 -- May 2023}{Data Analyst Intern}{Northwind Analytics, Pune}{
+&	\larrow{bgcol}  Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.\\[3pt]
+}
+
+\cvsection{Projects}
+
+\cvevent{2024}{Sales Forecast \normalfont\small(\href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast})}{Python, pandas, Prophet}{
+&	\larrow{bgcol}  Forecast weekly store sales within 6\% error for 60 stores.\\[3pt]
+}
+
+\cvsection{Education}
+
+\cvevent{2019 -- 2022}{B.Com}{Savitribai Phule Pune University, Pune}{
+&	\larrow{bgcol}  Google Data Analytics Certificate (2023)\\[3pt]
+}
+
+\cvsection{Achievements}
+
+\vspace{6pt}
+\begin{tabular*}{1\textwidth}{p{0cm} p{16.7cm}}
+&	\larrow{bgcol}  Employee of the quarter, Brightline Retail (Q2 2024)\\[3pt]
+\end{tabular*}
+
+\end{document}
+

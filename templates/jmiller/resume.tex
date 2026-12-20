@@ -1,0 +1,85 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “John Miller CV” (CC BY 4.0). Adapted: no photo, the sidebar is a page-high band behind two columns so content can continue on a second page, sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "John Miller CV" on Overleaf, CC BY 4.0
+% https://www.overleaf.com/latex/templates/john-miller-cv/djrtsjfvqmnq
+% Changes: page size option, no photo, the sidebar is a page-high band drawn
+% behind two columns (paracol) so content can continue on a second page,
+% sections filled from the resume builder.
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[british]{babel}
+\usepackage[a4paper,left=0.033\paperwidth,right=0.04\paperwidth,top=9mm,bottom=9mm]{geometry}
+\usepackage[stretch = 25, shrink = 25, tracking=true, letterspace=30]{microtype}
+\usepackage{xcolor}
+\usepackage{marvosym}
+\usepackage{enumitem}
+\setlist{parsep = 0pt, topsep = 0pt, partopsep = 1pt, itemsep = 1pt, leftmargin = 6mm}
+\usepackage{FiraSans}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{eso-pic}
+\usepackage{paracol}
+\definecolor{cvblue}{HTML}{304263}
+\AddToShipoutPictureBG{\AtPageLowerLeft{\color{cvblue!90}\rule{0.33\paperwidth}{\paperheight}}}
+\newcommand{\dates}[1]{\unskip\nobreak\hfil\penalty50\hskip1em\hbox{}\nobreak\hfill\mbox{\textbf{#1}}}
+\newcommand{\is}{\par\vskip.5ex plus .4ex}
+\newcommand{\smaller}[1]{{\small$\diamond$\ #1}}
+\newcommand{\headleft}[1]{\par\vspace*{3ex}\textsc{\textbf{#1}}\par%
+    \vspace*{-1.5ex}\hrulefill\par\vspace*{0.7ex}}
+\newcommand{\headright}[1]{\par\vspace*{2.5ex}\textsc{\Large\color{cvblue}#1}\par%
+     \vspace*{-2ex}{\color{cvblue}\hrulefill}\par}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\raggedbottom
+\columnratio{0.31}
+\setlength{\columnsep}{0.05\paperwidth}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+
+\begin{paracol}{2}
+\begingroup\color{white}
+\raggedright
+\vspace*{1ex}
+\Large Aarav \textbf{\textsc{Sharma}} \normalsize\\[0.5ex]
+Data Analyst\par
+\headleft{Profile Summary}
+Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+\headleft{Contact details}
+{\small
+\MVAt\ {\small \href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}} \\[0.5ex]
+\Mobilefone\ +91 98765 43210 \\[0.5ex]
+\Letter\ Pune, India \\[0.5ex]
+\Mundus\ \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} \\[0.5ex]
+\Mundus\ \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}\par}
+\headleft{Skills}
+\begin{itemize}
+\item \textbf{Data:} SQL, Excel, Power BI, Python, pandas
+\item \textbf{Business:} Retail KPIs, reporting, stakeholder communication
+\end{itemize}
+\par\endgroup
+\switchcolumn
+\vspace*{0.5ex}
+\headright{Experience}
+\textsc{Data Analyst} at \textit{Brightline Retail (Pune).} \dates{Jun 2023 -- Present}\par\vspace{0.6ex}
+\smaller{Built Power BI dashboards used by 40 store managers every week.}
+\is
+\smaller{Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.}
+\is
+\smaller{Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.}
+\par\vspace{1.5ex}
+\textsc{Data Analyst Intern} at \textit{Northwind Analytics (Pune).} \dates{Jan 2023 -- May 2023}\par\vspace{0.6ex}
+\smaller{Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.}
+\headright{Projects}
+\textsc{Sales Forecast} \textit{Python, pandas, Prophet} \dates{2024}\par\vspace{0.6ex}
+{\small \href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}}\par
+\smaller{Forecast weekly store sales within 6\% error for 60 stores.}
+\headright{Education}
+\textsc{B.Com.} \textit{Savitribai Phule Pune University, Pune}. \dates{2019 -- 2022}\par\smaller{Google Data Analytics Certificate (2023)}
+\headright{Certifications \& Awards}
+\smaller{Employee of the quarter, Brightline Retail (Q2 2024)}
+\end{paracol}
+
+\end{document}
+

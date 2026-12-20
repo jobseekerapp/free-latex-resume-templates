@@ -1,0 +1,78 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Simple Short CV” by Martin Hölzer (CC BY 4.0). Adapted: Linux Libertine instead of Fontin so it builds with pdfLaTeX, sections filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "Simple Short CV" by Martin Hoelzer on Overleaf, CC BY 4.0
+% https://www.overleaf.com/latex/templates/simple-short-cv/pfrrhrjjpzhv
+% Changes: compiles with pdfLaTeX, so Linux Libertine replaces the Fontin font
+% and geometry replaces layaureo; personal-data table holds contact details;
+% sections filled from the resume builder.
+\documentclass[a4paper,10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{libertine}
+\usepackage{url,parskip}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[top=2cm,bottom=2cm,left=2.5cm,right=2.5cm]{geometry}
+\usepackage{array}
+\usepackage{longtable}
+\setlength\LTleft{0pt}\setlength\LTright{\fill}\setlength\LTpre{0pt}\setlength\LTpost{0pt}
+\usepackage{hyperref}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
+\usepackage{titlesec}
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{3pt}{3pt}
+\begin{document}
+\pagestyle{empty}
+
+\par{\centering{\Huge \textsc{Aarav Sharma}}\\[4pt]{\large Data Analyst}\bigskip\par}
+
+\section{Personal Data}
+
+\begin{tabular}{rl}
+\textsc{Address:} & Pune, India \\
+\textsc{Phone:} & +91 98765 43210 \\
+\textsc{email:} & \href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com} \\
+\textsc{LinkedIn:} & \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} \\
+\textsc{GitHub:} & \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example} \\
+\end{tabular}
+
+\section{Profile}
+
+Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+
+\section{Work Experience}
+
+\begin{longtable}{>{\raggedleft\arraybackslash}p{3.4cm}|p{11cm}}
+Jun 2023 -- Present & \textsc{Data Analyst}, Brightline Retail, Pune \newline --\,Built Power BI dashboards used by 40 store managers every week. \newline --\,Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month. \newline --\,Automated the weekly sales report in Python and pandas, cutting it from two days to two hours. \\
+\multicolumn{2}{c}{} \\
+Jan 2023 -- May 2023 & \textsc{Data Analyst Intern}, Northwind Analytics, Pune \newline --\,Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates. \\
+\end{longtable}
+
+\section{Education}
+
+\begin{longtable}{>{\raggedleft\arraybackslash}p{3.4cm}|p{11cm}}
+2019 -- 2022 & \textsc{B.Com} \newline {\footnotesize Savitribai Phule Pune University, Pune} \newline --\,Google Data Analytics Certificate (2023) \\
+\end{longtable}
+
+\section{Projects}
+
+\begin{longtable}{>{\raggedleft\arraybackslash}p{3.4cm}|p{11cm}}
+2024 & \textsc{Sales Forecast}, Python, pandas, Prophet \newline {\footnotesize \href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}} \newline --\,Forecast weekly store sales within 6\% error for 60 stores. \\
+\end{longtable}
+
+\section{Skills}
+
+\begin{longtable}{>{\raggedleft\arraybackslash}p{3.4cm}|p{11cm}}
+\textsc{Data} & SQL, Excel, Power BI, Python, pandas \\
+\textsc{Business} & Retail KPIs, reporting, stakeholder communication \\
+\end{longtable}
+
+\section{Achievements}
+
+\begin{small}
+Employee of the quarter, Brightline Retail (Q2 2024)
+\end{small}
+
+\end{document}
+

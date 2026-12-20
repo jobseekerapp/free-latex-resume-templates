@@ -1,0 +1,170 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: Resume Professional Template – Software Engineer by Vaishanth (MIT). Adapted for this builder.
+% Licence: MIT (https://opensource.org/license/mit)
+%-------------------------
+% Resume Professional Template - Software Engineer
+% Author : Vaishanth
+% License : MIT
+% https://www.overleaf.com/latex/templates/resume-professional-template-software-engineer/ttwtyxskrcsz
+% Changes: page size option, sections filled from the resume builder.
+%-------------------------
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+\RequirePackage{tikz}
+\RequirePackage{xcolor}
+\definecolor{cvblue}{HTML}{0E5484}
+\definecolor{black}{HTML}{130810}
+\definecolor{darkcolor}{HTML}{0F4539}
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{LightGrey}{HTML}{666666}
+\usepackage{CormorantGaramond}
+\usepackage{charter}
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+\urlstyle{same}
+\definecolor{airforceblue}{rgb}{0.36, 0.54, 0.66}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\pdfgentounicode=1
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}}
+  }
+}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \def\jstw{1.0\textwidth}\jsfitii{\textbf{\large#1}}{\textbf{\small #2}}{\textit{\large#3}}{\textit{\small #4}}%
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \jscell\jswa\raggedright{\textbf{\large#1}} & \jscell\jswc\raggedleft{\textbf{\small #2}} \\
+      \jscell\jswa\raggedright{\textit{\large#3}} & \jscell\jswc\raggedleft{\textit{\small #4}} \\
+    \end{tabular*}\vspace{-7pt}
+}
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.1in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+% Long headings wrap instead of running off the page (added by jobseekerapp.com).
+\newdimen\jswa\newdimen\jswb\newdimen\jswc\newdimen\jsnat\newdimen\jsbud\def\jstw{\linewidth}
+\newcommand\jsmax[2]{\settowidth\jsnat{#2}\ifdim\jsnat>#1#1=\jsnat\fi}
+\newcommand\jsfit[3]{\jswa=0pt\jswb=0pt\jswc=0pt\jsmax\jswa{#1}\jsmax\jswb{#2}\jsmax\jswc{#3}\jsshare}
+\newcommand\jsfitii[4]{\jswa=0pt\jswb=0pt\jswc=0pt\jsmax\jswa{#1}\jsmax\jswc{#2}\jsmax\jswa{#3}\jsmax\jswc{#4}\jsshare}
+\newcommand\jsshare{\jsbud=\dimexpr\jstw-2\tabcolsep-2pt\relax
+\ifdim\dimexpr\jswa+\jswb+\jswc\relax>\jsbud
+\jsnat=\dimexpr\jsbud-\jswa-\jswb\relax\ifdim\jsnat<0.3\jsbud\jsnat=0.3\jsbud\fi
+\ifdim\jswc>\jsnat\jswc=\jsnat\fi
+\jsbud=\dimexpr\jsbud-\jswc\relax
+\ifdim\dimexpr\jswa+\jswb\relax>\jsbud
+\ifdim\jswb<0.5\jsbud\jswa=\dimexpr\jsbud-\jswb\relax
+\else\ifdim\jswa<0.5\jsbud\jswb=\dimexpr\jsbud-\jswa\relax
+\else\jswa=0.5\jsbud\jswb=0.5\jsbud\fi\fi\fi\fi
+\global\jswa=\jswa\global\jswb=\jswb\global\jswc=\jswc\relax}
+\newcommand\jscell[3]{\settowidth\jsnat{#3}\ifdim\jsnat>\dimexpr#1+0.1pt\relax\parbox[t]{#1}{#2#3}\else#3\fi}
+
+\begin{document}
+
+\begin{center}
+    {\huge Aarav Sharma} \\ \vspace{2pt}
+    {\large\textit{Data Analyst}} \\ \vspace{2pt}
+    +91 98765 43210 ~
+    \small{-}
+    Pune, India ~
+    \small{-}
+    \href{mailto:aarav.sharma@example.com}{\color{blue}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}} ~
+    \small{-}
+    \href{https://linkedin.com/in/aarav-example}{\color{blue}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example}} ~
+    \small{-}
+    \href{https://github.com/aarav-example}{\color{blue}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}}
+    \vspace{-7pt}
+\end{center}
+
+\section{\color{airforceblue}SUMMARY}
+
+{\normalsize Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.}
+
+\section{\color{airforceblue}EDUCATION}
+
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Savitribai Phule Pune University}{Pune}
+      {B.Com}{2019 -- 2022}
+      \resumeItemListStart
+            \resumeItem{\normalsize{Google Data Analytics Certificate (2023)}}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+  \vspace{-10pt}
+
+\section{\color{airforceblue}TECHNICAL SKILLS}
+
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{\normalsize{Data:}}{ \normalsize{SQL, Excel, Power BI, Python, pandas}} \\
+      \vspace{1.2pt}
+     \textbf{\normalsize{Business:}}{ \normalsize{Retail KPIs, reporting, stakeholder communication}}
+     }}
+ \end{itemize}
+ \vspace{-16pt}
+
+\section{\color{airforceblue}WORK EXPERIENCE}
+
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Data Analyst}{}
+      {Brightline Retail, Pune}{Jun 2023 -- Present}
+      \resumeItemListStart
+            \resumeItem{\normalsize{Built Power BI dashboards used by 40 store managers every week.}}
+            \resumeItem{\normalsize{Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.}}
+            \resumeItem{\normalsize{Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.}}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Data Analyst Intern}{}
+      {Northwind Analytics, Pune}{Jan 2023 -- May 2023}
+      \resumeItemListStart
+            \resumeItem{\normalsize{Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.}}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+  \vspace{-10pt}
+
+\section{\color{airforceblue}PROJECTS}
+
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Sales Forecast}{\href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}}
+      {Python, pandas, Prophet}{2024}
+      \resumeItemListStart
+            \resumeItem{\normalsize{Forecast weekly store sales within 6\% error for 60 stores.}}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+  \vspace{-10pt}
+
+\section{\color{airforceblue}ACHIEVEMENTS}
+
+\resumeItemListStart
+  \resumeItem{\normalsize{Employee of the quarter, Brightline Retail (Q2 2024)}}
+\resumeItemListEnd
+
+\end{document}
+

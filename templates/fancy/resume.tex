@@ -1,0 +1,42 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: moderncv class, “fancy” style, by Xavier Danaux and maintainers (LaTeX Project Public License 1.3c), used unchanged.
+% Licence: LPPL 1.3c (https://www.latex-project.org/lppl/lppl-1-3c/)
+% Resume in LaTeX, made with jobseekerapp.com/resume-builder
+% Class: moderncv by Xavier Danaux and maintainers, LaTeX Project Public License 1.3c (unchanged)
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{fancy}
+\moderncvcolor{grey}
+\usepackage[T1]{fontenc}
+\usepackage[scale=0.84]{geometry}
+\setlength{\hintscolumnwidth}{4.6cm}
+% The fancy style puts an unbreakable space before every entry, so a long section
+% ran off the page. Allow a page break there (not straight after a heading).
+\makeatletter
+\expandafter\patchcmd\csname\string\@cvitem\endcsname{\vspace*{-\separatorrulewidth}}{\penalty0\vspace*{-\separatorrulewidth}}{}{}
+\makeatother
+% Long addresses wrap: the link target stays exact, the text shown may break after . / @ or -.
+\renewcommand*{\emaillink}[2][]{\href{mailto:#2}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}}
+\renewcommand*{\httplink}[2][]{\href{http://#2}{#2}}
+\name{Aarav}{Sharma}
+\title{Data Analyst}
+\address{Pune, India}{}{}
+\phone[mobile]{+91 98765 43210}
+\email{aarav.sharma@example.com}
+\extrainfo{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example \textbar{} github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}
+\begin{document}
+\makecvtitle
+\section{Summary}
+\cvitem{}{Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.}
+\section{Experience}
+\cventry{Jun 2023 -- Present}{Data Analyst}{Brightline Retail}{Pune}{}{\begin{itemize}\item Built Power BI dashboards used by 40 store managers every week. \item Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month. \item Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.\end{itemize}}
+\cventry{Jan 2023 -- May 2023}{Data Analyst Intern}{Northwind Analytics}{Pune}{}{\begin{itemize}\item Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.\end{itemize}}
+\section{Projects}
+\cventry{2024}{Sales Forecast}{Python, pandas, Prophet}{github.com/aarav-example/forecast}{}{\begin{itemize}\item Forecast weekly store sales within 6\% error for 60 stores.\end{itemize}}
+\section{Education}
+\cventry{2019 -- 2022}{B.Com}{Savitribai Phule Pune University}{Pune}{}{Google Data Analytics Certificate (2023)}
+\section{Skills}
+\cvitem{Data}{SQL, Excel, Power BI, Python, pandas}
+\cvitem{Business}{Retail KPIs, reporting, stakeholder communication}
+\section{Achievements}
+\cvlistitem{Employee of the quarter, Brightline Retail (Q2 2024)}
+\end{document}

@@ -1,0 +1,88 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Scalable CV template” by Jarkko Rahikainen (CC BY 4.0). Adapted: no photo or date of birth, sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "Scalable CV template" on Overleaf, CC BY 4.0.
+% https://www.overleaf.com/latex/templates/scalable-cv-template/kxhfqtcpzqyf
+% Changes: page size option, no photo or date of birth, the details table spans
+% the page, sections filled from the resume builder.
+\documentclass[10pt,oneside]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[OT1]{fontenc}
+\usepackage[default]{raleway}
+\usepackage[hidelinks]{hyperref}
+\usepackage{longtable}
+\usepackage{geometry}
+\geometry{
+    a4paper,
+    left=1.2cm,
+    right=2.1cm,
+    top=1.6cm,
+    bottom=1.1cm
+}
+\usepackage{fancyhdr}
+\usepackage{fontawesome}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{caption}
+\captionsetup{justification=raggedright,singlelinecheck=false,font={Large, bf}}
+\newcommand{\itemlike}[2]
+{
+    \begin{tabular*}{1\textwidth}{p{2.5cm} p{\dimexpr\textwidth-3.5cm}}
+    \raggedright\hyphenpenalty=10000 ~\normalsize{{ \color{orange} #1:}} & #2\\ [3pt]
+    \end{tabular*}
+}
+\newcommand{\experience}[4]
+{
+    \textbf{#1} \hfill #3 \newline
+    \textit{#2} \newline
+    #4 \\ \\
+}
+\begin{document}
+\pagestyle{fancy}
+\thispagestyle{empty}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\fancyhead[L]{Aarav Sharma - Curriculum Vitae}
+\fancyhead[R]{}
+
+\begin{center}
+{\LARGE{\textbf{Aarav Sharma}} - Curriculum Vitae} \\
+\small{Data Analyst}
+\end{center}
+
+\noindent \itemlike{Contact}{Pune, India \newline +91 98765 43210 \newline \href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com} \newline \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} \newline \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}}\par
+\noindent \itemlike{Data}{SQL, Excel, Power BI, Python, pandas}\par
+\noindent \itemlike{Business}{Retail KPIs, reporting, stakeholder communication}\par
+
+\vspace{0.3cm}
+\noindent Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+
+\vspace{0.3cm}
+
+\begin{longtable}{p{\dimexpr0.2\columnwidth-2\tabcolsep\relax} p{\dimexpr0.8\columnwidth-2\tabcolsep\relax}}
+    \caption*{Work experience}\\
+    \hline\\
+    Jun 2023 -- Present & \experience{Data Analyst}{Brightline Retail}{\faMapMarker \textit{ Pune}}{\textbullet~Built Power BI dashboards used by 40 store managers every week. \newline \textbullet~Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month. \newline \textbullet~Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.}
+    Jan 2023 -- May 2023 & \experience{Data Analyst Intern}{Northwind Analytics}{\faMapMarker \textit{ Pune}}{\textbullet~Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.}
+\end{longtable}
+
+\begin{longtable}{p{\dimexpr0.2\columnwidth-2\tabcolsep\relax} p{\dimexpr0.8\columnwidth-2\tabcolsep\relax}}
+    \caption*{Projects}\\
+    \hline\\
+    2024 & \experience{Sales Forecast}{Python, pandas, Prophet}{\href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}}{\textbullet~Forecast weekly store sales within 6\% error for 60 stores.}
+\end{longtable}
+
+\begin{longtable}{p{\dimexpr0.2\columnwidth-2\tabcolsep\relax} p{\dimexpr0.8\columnwidth-2\tabcolsep\relax}}
+    \caption*{Education}\\
+    \hline\\
+    2019 -- 2022 & \experience{B.Com}{Savitribai Phule Pune University}{\faMapMarker \textit{ Pune}}{\textbf{Google Data Analytics Certificate (2023)}}
+\end{longtable}
+
+\begin{longtable}{p{\dimexpr0.2\columnwidth-2\tabcolsep\relax} p{\dimexpr0.8\columnwidth-2\tabcolsep\relax}}
+    \caption*{Awards}\\
+    \hline\\
+     & Employee of the quarter, Brightline Retail (Q2 2024) \\[3pt]
+\end{longtable}
+
+\end{document}
+

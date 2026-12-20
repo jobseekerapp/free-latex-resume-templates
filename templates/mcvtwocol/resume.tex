@@ -1,0 +1,105 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Two column CV template with moderncv” by Genki Ogaki (LPPL 1.3c), using the moderncv class (LPPL 1.3c). Adapted: the columns can continue on a second page, sections are filled from the builder’s form.
+% Licence: LPPL 1.3c (https://www.latex-project.org/lppl/lppl-1-3c/)
+% Adapted from "Two column CV template with moderncv" by Genki Ogaki on Overleaf,
+% LaTeX Project Public License 1.3c. Class: moderncv (LPPL 1.3c, unchanged).
+% https://www.overleaf.com/latex/templates/two-column-cv-template-with-moderncv/
+% Changes: page size option, the columns can continue on a second page, sections
+% filled from the resume builder.
+\documentclass[11pt,a4paper]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+\nopagenumbers{}
+\usepackage[T1]{fontenc}
+\usepackage[scale=0.9]{geometry}
+\usepackage{tabularx}
+\usepackage{mathpazo}
+\usepackage{paracol}
+\renewcommand*{\labelitemi}{-}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}
+\newcommand*{\experienceentry}[4][1.5mm]{
+    \subsection{#2} \vspace{-1.5mm}
+    \begin{tabularx}{\linewidth}{LR}
+        {\itshape #3} & {\itshape #4}
+    \end{tabularx}
+    \par\addvspace{#1}
+}
+\newcommand*{\educationentry}[4][0.5mm]{
+    \begin{tabularx}{\linewidth}{LR}
+        {\bfseries #3} & {\bfseries #4} \\
+    \end{tabularx}
+    {\itshape #2}
+    \par\addvspace{#1}
+}
+
+\name{Aarav}{Sharma}
+
+\title{Data Analyst}
+
+\address{Pune, India}{}{}
+
+\begin{document}
+
+\makecvtitle
+
+\vspace{-9.0mm}
+
+\begin{tabularx}{\textwidth}{C C C}
+    \emailsymbol\enspace \href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com} & \mobilephonesymbol\enspace +91 98765 43210 & \faLinkedin\enspace \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} \\
+    \faGithub\enspace \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example} &  & 
+\end{tabularx}
+
+\vspace{-2.0mm}
+
+\columnratio{0.63}
+\setlength{\columnsep}{0.03\textwidth}
+\begin{paracol}{2}
+\section{EXPERIENCE}
+
+\experienceentry{Brightline Retail}{Data Analyst}{Jun 2023 -- Present, Pune}
+\begin{itemize}
+\item Built Power BI dashboards used by 40 store managers every week.
+\item Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+\item Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+\end{itemize}
+\vspace{2.0mm}
+\experienceentry{Northwind Analytics}{Data Analyst Intern}{Jan 2023 -- May 2023, Pune}
+\begin{itemize}
+\item Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+\end{itemize}
+\vspace{2.0mm}
+
+\section{PROJECTS}
+
+\experienceentry{Sales Forecast}{Python, pandas, Prophet}{2024, \href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}}
+\begin{itemize}
+\item Forecast weekly store sales within 6\% error for 60 stores.
+\end{itemize}
+\vspace{2.0mm}
+\switchcolumn
+\section{SUMMARY}
+
+Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+
+\section{SKILLS}
+
+\begin{tabularx}{\linewidth}{>{\bfseries}l@{\hskip 3.5mm}L}
+Data &SQL, Excel, Power BI, Python, pandas \\
+Business &Retail KPIs, reporting, stakeholder communication \\
+\end{tabularx}
+
+\section{EDUCATION}
+
+\educationentry{B.Com, Google Data Analytics Certificate (2023)}{Savitribai Phule Pune University, Pune}{2019 -- 2022}
+
+\section{AWARDS}
+
+\begin{itemize}
+\item Employee of the quarter, Brightline Retail (Q2 2024)
+\end{itemize}
+\end{paracol}
+
+\end{document}
+

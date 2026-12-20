@@ -1,0 +1,123 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Rover Resume” by Subidit (CC BY 4.0). Adapted: Roboto instead of Inter, footer without the template name, sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+%-------------------------
+% Adapted from "Rover Resume - Fancy Template" on Overleaf, CC BY 4.0
+% Link: https://github.com/subidit/rover-resume
+% https://www.overleaf.com/latex/templates/rover-resume/bpzqtssvfgsn
+% Changes: page size option, Roboto instead of Inter (not on our server),
+% footer without the template name, sections filled from the resume builder.
+%------------------------
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[sfdefault]{roboto}
+\renewcommand*\familydefault{\sfdefault}
+\newcommand{\interthin}{\fontseries{thin}\selectfont}
+\newcommand{\interheavy}{\fontseries{black}\selectfont}
+\usepackage{geometry}
+\geometry{
+a4paper,
+top=1.8cm,
+bottom=1in,
+left=2.5cm,
+right=2.5cm
+}
+\setcounter{secnumdepth}{0}
+\pdfgentounicode=1
+\usepackage{enumitem}
+\setlist[itemize]{
+    noitemsep,
+    left=0pt..1.5em
+}
+\setlist[description]{itemsep=0pt}
+\usepackage[dvipsnames]{xcolor}
+\colorlet{icnclr}{gray}
+\usepackage{titlesec}
+\titlespacing{\subsection}{0pt}{*0}{*0}
+\titlespacing{\subsubsection}{0pt}{*0}{*0}
+\titleformat{\section}{\color{Sepia}\large\fontseries{black}\selectfont\uppercase}{}{}{\ruleafter}[\global\RemVStrue]
+\titleformat{\subsection}{\large\fontseries{sb}\selectfont}{}{}{\rvs}
+\titleformat{\subsubsection}{\large\fontseries{medium}\selectfont}{}{}{}
+\usepackage{xhfill}
+\newcommand\ruleafter[1]{#1~\xrfill[.5ex]{1pt}[gray]}
+\newif\ifRemVS
+\newcommand{\rvs}{
+    \ifRemVS
+        \vspace{-1.5ex}
+    \fi
+    \global\RemVSfalse
+}
+\usepackage{fontawesome5}
+\usepackage[bookmarks=false]{hyperref}
+\hypersetup{
+    colorlinks=true,
+    urlcolor=Sepia,
+}
+\usepackage[page]{totalcount}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhf{}
+\cfoot{\color{darkgray} Page \thepage{} of \totalpages}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+
+\begin{center}
+    {\fontsize{36}{36}\selectfont \interthin \MakeUppercase{Aarav}\interheavy \MakeUppercase{Sharma}} \\ \medskip
+    {\large Data Analyst} \\ \bigskip
+    \mbox{{\color{icnclr}\faEnvelope[regular]} \href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}} $|$
+    \mbox{{\color{icnclr}\faIcon{mobile-alt}} +91 98765 43210} $|$
+    \mbox{{\color{icnclr}\faIcon{map-marker-alt}} Pune, India} $|$
+    \mbox{{\color{icnclr}\faLinkedinIn} \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example}} $|$
+    \mbox{{\color{icnclr}\faGithub} \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}}
+\end{center}
+
+\section{Summary}
+
+Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+
+\section{Education}
+
+\subsection{Savitribai Phule Pune University, Pune \hfill 2019 -- 2022}
+\subsubsection{B.Com}
+\begin{itemize}
+\item Google Data Analytics Certificate (2023)
+\end{itemize}
+
+\section{Experience}
+
+\subsection{Brightline Retail \hfill Jun 2023 -- Present}
+\subsubsection{Data Analyst \hfill Pune}
+\begin{itemize}
+\item Built Power BI dashboards used by 40 store managers every week.
+\item Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+\item Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+\end{itemize}
+\subsection{Northwind Analytics \hfill Jan 2023 -- May 2023}
+\subsubsection{Data Analyst Intern \hfill Pune}
+\begin{itemize}
+\item Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+\end{itemize}
+
+\section{Skills}
+
+\begin{description}
+    \item[Data] SQL, Excel, Power BI, Python, pandas
+    \item[Business] Retail KPIs, reporting, stakeholder communication
+\end{description}
+
+\section{Projects}
+
+\subsection{Sales Forecast {\normalfont $|$ \textit{Python, pandas, Prophet}} {\normalfont $|$ \href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}} \hfill 2024}
+\begin{itemize}
+\item Forecast weekly store sales within 6\% error for 60 stores.
+\end{itemize}
+
+\section{Certification \& Awards}
+
+\begin{itemize}
+\item Employee of the quarter, Brightline Retail (Q2 2024)
+\end{itemize}
+
+\end{document}
+

@@ -1,0 +1,109 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Modern Simple ATS-Friendly LaTeX CV” by Yousef (CC BY 4.0), using the moderncv class (LPPL 1.3c). Adapted: sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "Modern Simple ATS-Friendly LaTeX CV" by Yousef on Overleaf, CC BY 4.0.
+% Class: moderncv (LPPL 1.3c, unchanged).
+% https://www.overleaf.com/latex/templates/modern-simple-ats-friendly-latex-cv/
+% Changes: page size option, sections filled from the resume builder.
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\nopagenumbers{}
+\usepackage[utf8]{inputenc}
+\usepackage{ragged2e}
+\usepackage[scale=0.915]{geometry}
+\usepackage{multicol}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\newcommand*{\customcventry}[7][.13em]{
+\def\jstw{\linewidth}\jsfitii{{\bfseries #4}}{{\bfseries #5}}{{\itshape #3}}{{\itshape #2}}%
+\begin{tabular}{@{}l}
+\jscell\jswa\raggedright{{\bfseries #4}} \\
+\jscell\jswa\raggedright{{\itshape #3}}
+\end{tabular}
+\hfill
+\begin{tabular}{l@{}}
+\jscell\jswc\raggedright{{\bfseries #5}} \\
+\jscell\jswc\raggedright{{\itshape #2}}
+\end{tabular}
+\ifx&#7&%
+\else{\\%
+\begin{minipage}{\maincolumnwidth}%
+\small#7%
+\end{minipage}}\fi%
+\par\addvspace{#1}}
+% Long headings wrap instead of running off the page (added by jobseekerapp.com).
+\newdimen\jswa\newdimen\jswb\newdimen\jswc\newdimen\jsnat\newdimen\jsbud\def\jstw{\linewidth}
+\newcommand\jsmax[2]{\settowidth\jsnat{#2}\ifdim\jsnat>#1#1=\jsnat\fi}
+\newcommand\jsfit[3]{\jswa=0pt\jswb=0pt\jswc=0pt\jsmax\jswa{#1}\jsmax\jswb{#2}\jsmax\jswc{#3}\jsshare}
+\newcommand\jsfitii[4]{\jswa=0pt\jswb=0pt\jswc=0pt\jsmax\jswa{#1}\jsmax\jswc{#2}\jsmax\jswa{#3}\jsmax\jswc{#4}\jsshare}
+\newcommand\jsshare{\jsbud=\dimexpr\jstw-2\tabcolsep-2pt\relax
+\ifdim\dimexpr\jswa+\jswb+\jswc\relax>\jsbud
+\jsnat=\dimexpr\jsbud-\jswa-\jswb\relax\ifdim\jsnat<0.3\jsbud\jsnat=0.3\jsbud\fi
+\ifdim\jswc>\jsnat\jswc=\jsnat\fi
+\jsbud=\dimexpr\jsbud-\jswc\relax
+\ifdim\dimexpr\jswa+\jswb\relax>\jsbud
+\ifdim\jswb<0.5\jsbud\jswa=\dimexpr\jsbud-\jswb\relax
+\else\ifdim\jswa<0.5\jsbud\jswb=\dimexpr\jsbud-\jswa\relax
+\else\jswa=0.5\jsbud\jswb=0.5\jsbud\fi\fi\fi\fi
+\global\jswa=\jswa\global\jswb=\jswb\global\jswc=\jswc\relax}
+\newcommand\jscell[3]{\settowidth\jsnat{#3}\ifdim\jsnat>\dimexpr#1+0.1pt\relax\parbox[t]{#1}{#2#3}\else#3\fi}
+
+
+\name{Aarav}{Sharma}
+
+\begin{document}
+
+\makecvtitle
+
+\vspace*{-16mm}
+
+\begin{center}\textbf{ Data Analyst}\end{center}
+
+\begin{center}
+\begin{tabular}{ c @{\hspace{1.5em}} c @{\hspace{1.5em}} c }
+\jscell{0.3\linewidth}\centering{\faMobile\enspace +91 98765 43210} & \jscell{0.3\linewidth}\centering{\faEnvelope\enspace \href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}} & \jscell{0.3\linewidth}\centering{\faHome\enspace Pune, India} \\
+\jscell{0.3\linewidth}\centering{\faLinkedin\enspace {\color{blue} \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example}}} & \jscell{0.3\linewidth}\centering{\faGithub\enspace {\color{blue} \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}}}
+\end{tabular}
+\end{center}
+
+\section{Profile}
+
+{Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.}
+
+\section{Professional Experience}
+
+\customcventry{Jun 2023 -- Present}{(Brightline Retail)}{Data Analyst,}{Pune}{}{{\begin{itemize}[leftmargin=0.6cm, label={\textbullet}, itemsep=1pt, topsep=1pt]
+\item Built Power BI dashboards used by 40 store managers every week.
+\item Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+\item Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+\end{itemize}}}
+\customcventry{Jan 2023 -- May 2023}{(Northwind Analytics)}{Data Analyst Intern,}{Pune}{}{{\begin{itemize}[leftmargin=0.6cm, label={\textbullet}, itemsep=1pt, topsep=1pt]
+\item Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+\end{itemize}}}
+
+\section{Projects}
+
+\customcventry{2024}{Python, pandas, Prophet}{Sales Forecast}{{\color{blue}\href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}}}{}{{\begin{itemize}[leftmargin=0.6cm, label={\textbullet}, itemsep=1pt, topsep=1pt]
+\item Forecast weekly store sales within 6\% error for 60 stores.
+\end{itemize}}}
+
+\section{Education}
+
+\customcventry{2019 -- 2022}{Savitribai Phule Pune University}{B.Com}{Pune}{}{{Google Data Analytics Certificate (2023)}}
+
+\section{Skills}
+
+{\begin{itemize}[label=\textbullet]
+\item {\textbf{Data:} SQL, Excel, Power BI, Python, pandas}
+\item {\textbf{Business:} Retail KPIs, reporting, stakeholder communication}
+\end{itemize}}
+
+\section{Certifications \& Awards}
+
+{\begin{itemize}[label=\textbullet]
+\item Employee of the quarter, Brightline Retail (Q2 2024)
+\end{itemize}}
+
+\end{document}
+

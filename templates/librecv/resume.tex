@@ -1,0 +1,100 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Libre CV” by Samuel Boïté (CC BY 4.0). Adapted: sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "Libre CV" by Samuel Boite, CC BY 4.0
+% https://www.overleaf.com/latex/templates/libre-cv/bmdtjqdhwtsz
+% Changes: page size option, sections filled from the resume builder.
+\documentclass[11pt]{article}
+\usepackage[english]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{cmbright}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage[a4paper]{geometry}
+\usepackage{hyperref}
+\usepackage[sf]{libertine}
+\usepackage{microtype}
+\usepackage{paracol}
+\usepackage{supertabular}
+\usepackage{titlesec}
+\hypersetup{colorlinks, urlcolor=black, linkcolor=black}
+\geometry{hmargin=1.75cm, vmargin=2cm}
+\columnratio{0.65, 0.35}
+\setlength\columnsep{0.05\textwidth}
+\setlength\parindent{0pt}
+\setlength{\smallskipamount}{6pt plus 3pt minus 3pt}
+\setlength{\medskipamount}{12pt plus 6pt minus 6pt}
+\setlength{\bigskipamount}{18pt plus 8pt minus 8pt}
+\pagestyle{empty}
+\titleformat{\section}{\scshape\LARGE\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{\bigskipamount}{\smallskipamount}
+\newcommand{\heading}[2]{\centering{\sffamily\Huge #1}\\\smallskip{\large{#2}}}
+\newcommand{\entry}[4]{{{\textbf{#1}}} \hfill #3 \\ #2 \hfill #4}
+% Long headings wrap instead of running off the page (added by jobseekerapp.com).
+\newdimen\jswa\newdimen\jswb\newdimen\jswc\newdimen\jsnat\newdimen\jsbud\def\jstw{\linewidth}
+\newcommand\jsmax[2]{\settowidth\jsnat{#2}\ifdim\jsnat>#1#1=\jsnat\fi}
+\newcommand\jsfit[3]{\jswa=0pt\jswb=0pt\jswc=0pt\jsmax\jswa{#1}\jsmax\jswb{#2}\jsmax\jswc{#3}\jsshare}
+\newcommand\jsfitii[4]{\jswa=0pt\jswb=0pt\jswc=0pt\jsmax\jswa{#1}\jsmax\jswc{#2}\jsmax\jswa{#3}\jsmax\jswc{#4}\jsshare}
+\newcommand\jsshare{\jsbud=\dimexpr\jstw-2\tabcolsep-2pt\relax
+\ifdim\dimexpr\jswa+\jswb+\jswc\relax>\jsbud
+\jsnat=\dimexpr\jsbud-\jswa-\jswb\relax\ifdim\jsnat<0.3\jsbud\jsnat=0.3\jsbud\fi
+\ifdim\jswc>\jsnat\jswc=\jsnat\fi
+\jsbud=\dimexpr\jsbud-\jswc\relax
+\ifdim\dimexpr\jswa+\jswb\relax>\jsbud
+\ifdim\jswb<0.5\jsbud\jswa=\dimexpr\jsbud-\jswb\relax
+\else\ifdim\jswa<0.5\jsbud\jswb=\dimexpr\jsbud-\jswa\relax
+\else\jswa=0.5\jsbud\jswb=0.5\jsbud\fi\fi\fi\fi
+\global\jswa=\jswa\global\jswb=\jswb\global\jswc=\jswc\relax}
+\newcommand\jscell[3]{\settowidth\jsnat{#3}\ifdim\jsnat>\dimexpr#1+0.1pt\relax\parbox[t]{#1}{#2#3}\else#3\fi}
+
+\begin{document}
+\begin{paracol}{2}
+\heading{Aarav Sharma}{Data Analyst}
+\switchcolumn
+\vspace{0.01\textheight}
+\begin{supertabular}{ll}
+\footnotesize\faPhone & \jscell{\dimexpr\linewidth-1.3em-4\tabcolsep\relax}\raggedright{+91 98765 43210} \\
+\footnotesize\faEnvelope & \jscell{\dimexpr\linewidth-1.3em-4\tabcolsep\relax}\raggedright{\href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}} \\
+\footnotesize\faMapMarker* & \jscell{\dimexpr\linewidth-1.3em-4\tabcolsep\relax}\raggedright{Pune, India} \\
+\footnotesize\faLinkedin & \jscell{\dimexpr\linewidth-1.3em-4\tabcolsep\relax}\raggedright{\href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example}} \\
+\footnotesize\faGithub & \jscell{\dimexpr\linewidth-1.3em-4\tabcolsep\relax}\raggedright{\href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}} \\
+\end{supertabular}
+\bigskip
+\switchcolumn*
+\section{profile}
+Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+\section{experience}
+\entry{Brightline Retail}{Data Analyst}{Pune}{Jun 2023 -- Present}
+\begin{itemize}[noitemsep,leftmargin=3.5mm,rightmargin=0mm,topsep=6pt]
+\item Built Power BI dashboards used by 40 store managers every week.
+\item Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+\item Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+\end{itemize}
+\medskip
+\entry{Northwind Analytics}{Data Analyst Intern}{Pune}{Jan 2023 -- May 2023}
+\begin{itemize}[noitemsep,leftmargin=3.5mm,rightmargin=0mm,topsep=6pt]
+\item Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+\end{itemize}
+\section{projects}
+\entry{Sales Forecast}{Python, pandas, Prophet}{\href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}}{2024}
+\begin{itemize}[noitemsep,leftmargin=3.5mm,rightmargin=0mm,topsep=6pt]
+\item Forecast weekly store sales within 6\% error for 60 stores.
+\end{itemize}
+\section{education}
+\entry{Savitribai Phule Pune University}{B.Com}{Pune}{2019 -- 2022}
+\begin{itemize}[noitemsep,leftmargin=3.5mm,rightmargin=0mm,topsep=6pt]
+\item Google Data Analytics Certificate (2023)
+\end{itemize}
+\switchcolumn
+\section{skills}
+\textsc{Data}\\
+SQL \textperiodcentered{} Excel \textperiodcentered{} Power BI \textperiodcentered{} Python \textperiodcentered{} pandas
+
+\smallskip
+\textsc{Business}\\
+Retail KPIs \textperiodcentered{} reporting \textperiodcentered{} stakeholder communication
+\section{awards}
+Employee of the quarter, Brightline Retail (Q2 2024)
+\end{paracol}
+\end{document}

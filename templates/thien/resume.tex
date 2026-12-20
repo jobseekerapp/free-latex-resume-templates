@@ -1,0 +1,103 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Thien Tran Duy’s CV” by Thien (CC BY 4.0). Adapted: Latin Modern with microtype letter spacing for pdfLaTeX instead of fontspec, sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "Thien Tran Duy's CV" by Thien on Overleaf, CC BY 4.0
+% https://www.overleaf.com/latex/templates/thien-tran-duys-cv/ntchzvgmhtqg
+% Changes: page size option, pdfLaTeX with Latin Modern and microtype letter
+% spacing instead of fontspec, scrlayer-scrpage instead of scrpage2, sections
+% filled from the resume builder.
+\documentclass[a4paper, oneside, final, DIV=16]{scrartcl}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[letterspace=200]{microtype}
+\usepackage{scrlayer-scrpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage{tabularx,colortbl}
+\usepackage{enumitem}
+\setlength{\parskip}{0.1cm}
+\setlength{\parindent}{0pt}
+\linespread{1.08}
+\usepackage[colorlinks=true,linkcolor=red,urlcolor=magenta]{hyperref}
+\titleformat{\section}{\large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{3pt}
+\setlist[itemize]{nosep, leftmargin=1.5em, topsep=2pt, after=\vspace{4pt}}
+\newcommand{\gray}{\rowcolor[gray]{.90}}
+\pagestyle{scrheadings}
+\clearpairofpagestyles
+\begin{document}
+
+\cofoot{\fontsize{11}{15}\selectfont
+\textls[100]{Pune, India}\\
+\slshape {\Large\Letter}\ \href{mailto:aarav.sharma@example.com}{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}\ {\Large\Telefon} +91 98765 43210
+}
+
+\begin{center}
+{\fontsize{32}{32}\selectfont\scshape\textls[200]{\MakeLowercase{Aarav Sharma}}}\\[6pt]
+{\large Data Analyst}\\[4pt]
+{\small \href{https://linkedin.com/in/aarav-example}{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} \quad \href{https://github.com/aarav-example}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}}
+\end{center}
+\vspace{0.1cm}
+
+\section{Objective}
+
+Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.
+
+\section{Work Experience}
+
+\begin{tabularx}{0.97\linewidth}{>{\raggedleft\scshape}p{2cm}X}
+\gray Period & \textbf{Jun 2023 -- Present}\\
+\gray Position & \textbf{Data Analyst}\\
+\gray Employer & \textbf{Brightline Retail} \hfill Pune\\
+\end{tabularx}
+\begin{itemize}
+\item Built Power BI dashboards used by 40 store managers every week.
+\item Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+\item Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+\end{itemize}
+
+\begin{tabularx}{0.97\linewidth}{>{\raggedleft\scshape}p{2cm}X}
+\gray Period & \textbf{Jan 2023 -- May 2023}\\
+\gray Position & \textbf{Data Analyst Intern}\\
+\gray Employer & \textbf{Northwind Analytics} \hfill Pune\\
+\end{tabularx}
+\begin{itemize}
+\item Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+\end{itemize}
+
+\section{Projects}
+
+\begin{tabularx}{0.97\linewidth}{>{\raggedleft\scshape}p{2cm}X}
+\gray Period & \textbf{2024}\\
+\gray Project & \textbf{Sales Forecast} \hfill \href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}\\
+\gray Tools & Python, pandas, Prophet\\
+\end{tabularx}
+\begin{itemize}
+\item Forecast weekly store sales within 6\% error for 60 stores.
+\end{itemize}
+
+\section{Education}
+
+\begin{tabularx}{0.97\linewidth}{>{\raggedleft\scshape}p{2cm}X}
+\gray Period & \textbf{2019 -- 2022}\\
+\gray Degree & \textbf{B.Com}\\
+\gray University & \textbf{Savitribai Phule Pune University} \hfill Pune\\
+\gray Notes & Google Data Analytics Certificate (2023)\\
+\end{tabularx}
+
+\section{Skills}
+
+\begin{tabularx}{\linewidth}{ @{} >{\bfseries}l @{\hspace{6ex}} X }
+Data & SQL, Excel, Power BI, Python, pandas \\
+Business & Retail KPIs, reporting, stakeholder communication \\
+\end{tabularx}
+
+\section{Achievements}
+
+\begin{itemize}
+\item Employee of the quarter, Brightline Retail (Q2 2024)
+\end{itemize}
+
+\end{document}
+

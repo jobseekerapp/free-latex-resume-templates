@@ -1,0 +1,158 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: “Off-Campus Template” by Tejas Khairnar (CC BY 4.0). Adapted: no roll number, sections are filled from the builder’s form.
+% Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+% Adapted from "Off-Campus Template" by Tejas Khairnar on Overleaf, CC BY 4.0
+% https://www.overleaf.com/latex/templates/off-campus-template/ygwmktvmvhjm
+% Changes: page size option, unused packages and the roll-number field removed,
+% Latin Modern instead of bitmap Computer Modern (same look, faster to build),
+% sections filled from the resume builder.
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\usepackage{fontawesome}
+\usepackage{amsmath} % for \text (the original got it from tcolorbox[most], which is slow)
+\geometry{left=0.85cm, top=0.8cm, right=0.85cm, bottom=0.6cm}
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+\newcommand{\resumeExp}[4]{
+\vspace{0mm}\item[]
+    \def\jstw{\linewidth}\jsfitii{\small\textbf{#1}}{\footnotesize{#3}}{\footnotesize{\text{#2}}}{\footnotesize{#4}}%
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+        \hspace{-4.4mm} \jscell\jswa\raggedright{\small\textbf{#1}} & \jscell\jswc\raggedleft{\footnotesize{#3}}\vspace{-1.2mm}\\
+        \hspace{-4.3mm} \jscell\jswa\raggedright{\footnotesize{\text{#2}}} & \jscell\jswc\raggedleft{\footnotesize{#4}}
+    \end{tabular*}
+    \vspace{-6.1mm}
+}
+\newcommand{\resumeEdu}[4]{
+\vspace{0mm}\item[]
+    \def\jstw{\linewidth}\jsfitii{\small\textbf{#1}}{\footnotesize{#3}}{\footnotesize{#2}}{\footnotesize{#4}}%
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+        \hspace{-4.3mm} \jscell\jswa\raggedright{\small\textbf{#1}} & \jscell\jswc\raggedleft{\footnotesize{#3}}\vspace{-1mm} \\
+        \hspace{-4.3mm} \jscell\jswa\raggedright{\footnotesize{#2}} & \jscell\jswc\raggedleft{\footnotesize{#4}}
+    \end{tabular*}
+    \vspace{-3.2mm}
+}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm,itemsep=-2.5mm]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-1.5mm}}
+% Long headings wrap instead of running off the page (added by jobseekerapp.com).
+\newdimen\jswa\newdimen\jswb\newdimen\jswc\newdimen\jsnat\newdimen\jsbud\def\jstw{\linewidth}
+\newcommand\jsmax[2]{\settowidth\jsnat{#2}\ifdim\jsnat>#1#1=\jsnat\fi}
+\newcommand\jsfit[3]{\jswa=0pt\jswb=0pt\jswc=0pt\jsmax\jswa{#1}\jsmax\jswb{#2}\jsmax\jswc{#3}\jsshare}
+\newcommand\jsfitii[4]{\jswa=0pt\jswb=0pt\jswc=0pt\jsmax\jswa{#1}\jsmax\jswc{#2}\jsmax\jswa{#3}\jsmax\jswc{#4}\jsshare}
+\newcommand\jsshare{\jsbud=\dimexpr\jstw-2\tabcolsep-2pt\relax
+\ifdim\dimexpr\jswa+\jswb+\jswc\relax>\jsbud
+\jsnat=\dimexpr\jsbud-\jswa-\jswb\relax\ifdim\jsnat<0.3\jsbud\jsnat=0.3\jsbud\fi
+\ifdim\jswc>\jsnat\jswc=\jsnat\fi
+\jsbud=\dimexpr\jsbud-\jswc\relax
+\ifdim\dimexpr\jswa+\jswb\relax>\jsbud
+\ifdim\jswb<0.5\jsbud\jswa=\dimexpr\jsbud-\jswb\relax
+\else\ifdim\jswa<0.5\jsbud\jswb=\dimexpr\jsbud-\jswa\relax
+\else\jswa=0.5\jsbud\jswb=0.5\jsbud\fi\fi\fi\fi
+\global\jswa=\jswa\global\jswb=\jswb\global\jswc=\jswc\relax}
+\newcommand\jscell[3]{\settowidth\jsnat{#3}\ifdim\jsnat>\dimexpr#1+0.1pt\relax\parbox[t]{#1}{#2#3}\else#3\fi}
+
+\begin{document}
+\fontfamily{lmr}\selectfont
+
+\begin{center}
+    \LARGE{\textbf{Aarav Sharma}}\\[1mm]
+    \small{Data Analyst}
+\end{center}
+\vspace{-6.5mm}
+\begin{center}
+    \small{\faPhone \hspace{0.2mm} +91 98765 43210 | \href{mailto:aarav.sharma@example.com}{\faEnvelope \hspace{0.2mm} aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com} | \href{https://github.com/aarav-example}{\faGithub \hspace{0.2mm} github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example} | \href{https://linkedin.com/in/aarav-example}{\faLinkedinSquare \hspace{0.2mm} linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example} | \faMapMarker \hspace{0.2mm} Pune, India}
+\end{center}
+\vspace{-5.5mm}
+
+\section{Summary}
+
+{\small Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.}
+
+\vspace{-2mm}
+
+\section{Education}
+
+\resumeSubHeadingListStart
+\resumeEdu
+{Savitribai Phule Pune University, Pune}
+{B.Com}
+{2019 -- 2022}
+{Google Data Analytics Certificate (2023)}
+\resumeSubHeadingListEnd
+
+\vspace{-1.5mm}
+
+\section{Experience}
+
+\resumeSubHeadingListStart
+\resumeExp
+{Brightline Retail}
+{Data Analyst}
+{Jun 2023 -- Present}
+{Pune}
+\resumeItemListStart
+\item[$\bullet$] Built Power BI dashboards used by 40 store managers every week.
+\item[$\bullet$] Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.
+\item[$\bullet$] Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.
+\resumeItemListEnd
+\resumeExp
+{Northwind Analytics}
+{Data Analyst Intern}
+{Jan 2023 -- May 2023}
+{Pune}
+\resumeItemListStart
+\item[$\bullet$] Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\vspace{-1.5mm}
+
+\section{Projects}
+
+\resumeSubHeadingListStart
+\resumeExp
+{Sales Forecast}
+{Python, pandas, Prophet}
+{2024}
+{\href{https://github.com/aarav-example/forecast}{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}}
+\resumeItemListStart
+\item[$\bullet$] Forecast weekly store sales within 6\% error for 60 stores.
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\vspace{-1.5mm}
+
+\section{Technical Skills}
+
+\resumeItemListStart
+\item[$\bullet$] \textbf{Data}: SQL, Excel, Power BI, Python, pandas
+\item[$\bullet$] \textbf{Business}: Retail KPIs, reporting, stakeholder communication
+\resumeItemListEnd
+
+\section{Achievements}
+
+\resumeItemListStart
+\item[$\bullet$] Employee of the quarter, Brightline Retail (Q2 2024)
+\resumeItemListEnd
+
+\end{document}
+

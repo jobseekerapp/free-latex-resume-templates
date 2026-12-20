@@ -1,0 +1,140 @@
+% Resume made with https://jobseekerapp.com/resume-builder
+% Template: Rezume by Nanu Panchamurthy (MIT), based on sb2nov/resume (MIT). Adapted for this builder.
+% Licence: MIT (https://opensource.org/license/mit)
+%-------------------------
+% Rezume, a latex resume template for developers
+% Author : Nanu Panchamurthy
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%-------------------------
+\documentclass[a4paper,11pt]{article}
+\usepackage{verbatim}
+\usepackage{titlesec}
+\usepackage{color}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{latexsym}
+\usepackage{marvosym}
+\usepackage[empty]{fullpage}
+\usepackage[hidelinks]{hyperref}
+\usepackage[normalem]{ulem}
+\usepackage[english]{babel}
+\input glyphtounicode
+\pdfgentounicode=1
+\usepackage[default]{sourcesanspro}
+\urlstyle{same}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0in}
+\renewcommand{\footrulewidth}{0in}
+\setlength{\tabcolsep}{0in}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\topmargin}{-0.5in}
+\addtolength{\textwidth}{1.0in}
+\addtolength{\textheight}{1.0in}
+\raggedbottom{}
+\raggedright{}
+\titleformat{\section}
+  {\scshape\large}{}
+    {0em}{\color{blue}}[\color{black}\titlerule\vspace{0pt}]
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand{\ULdepth}{2pt}
+\newcommand{\resumeItem}[1]{
+  \item\small{#1}
+}
+\newcommand{\resumeItemListStart}{\begin{itemize}[rightmargin=0.11in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+\newcommand{\resumeSectionType}[3]{
+  \item\begin{tabular*}{0.96\textwidth}[t]{
+    p{0.15\linewidth}p{0.02\linewidth}p{0.81\linewidth}
+  }
+    \textbf{#1} & #2 & #3
+  \end{tabular*}\vspace{-2pt}
+}
+\newcommand{\resumeTrioHeading}[3]{
+  \item\small{
+    \def\jstw{0.96\textwidth}\jsfit{\textbf{#1}}{\textit{#2}}{#3}%
+    \begin{tabular*}{0.96\textwidth}[t]{
+      l@{\extracolsep{\fill}}c@{\extracolsep{\fill}}r
+    }
+      \jscell\jswa\raggedright{\textbf{#1}} & \jscell\jswb\centering{\textit{#2}} & \jscell\jswc\raggedleft{#3}
+    \end{tabular*}
+  }
+}
+\newcommand{\resumeQuadHeading}[4]{
+  \item
+  \def\jstw{0.96\textwidth}\jsfitii{\textbf{#1}}{#2}{\textit{\small#3}}{\textit{\small #4}}%
+    \begin{tabular*}{0.96\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \jscell\jswa\raggedright{\textbf{#1}} & \jscell\jswc\raggedleft{#2} \\
+    \jscell\jswa\raggedright{\textit{\small#3}} & \jscell\jswc\raggedleft{\textit{\small #4}} \\
+  \end{tabular*}
+}
+\newcommand{\resumeHeadingListStart}{
+  \begin{itemize}[leftmargin=0.15in, label={}]
+}
+\newcommand{\resumeHeadingListEnd}{\end{itemize}}
+% Long headings wrap instead of running off the page (added by jobseekerapp.com).
+\newdimen\jswa\newdimen\jswb\newdimen\jswc\newdimen\jsnat\newdimen\jsbud\def\jstw{\linewidth}
+\newcommand\jsmax[2]{\settowidth\jsnat{#2}\ifdim\jsnat>#1#1=\jsnat\fi}
+\newcommand\jsfit[3]{\jswa=0pt\jswb=0pt\jswc=0pt\jsmax\jswa{#1}\jsmax\jswb{#2}\jsmax\jswc{#3}\jsshare}
+\newcommand\jsfitii[4]{\jswa=0pt\jswb=0pt\jswc=0pt\jsmax\jswa{#1}\jsmax\jswc{#2}\jsmax\jswa{#3}\jsmax\jswc{#4}\jsshare}
+\newcommand\jsshare{\jsbud=\dimexpr\jstw-2\tabcolsep-2pt\relax
+\ifdim\dimexpr\jswa+\jswb+\jswc\relax>\jsbud
+\jsnat=\dimexpr\jsbud-\jswa-\jswb\relax\ifdim\jsnat<0.3\jsbud\jsnat=0.3\jsbud\fi
+\ifdim\jswc>\jsnat\jswc=\jsnat\fi
+\jsbud=\dimexpr\jsbud-\jswc\relax
+\ifdim\dimexpr\jswa+\jswb\relax>\jsbud
+\ifdim\jswb<0.5\jsbud\jswa=\dimexpr\jsbud-\jswb\relax
+\else\ifdim\jswa<0.5\jsbud\jswb=\dimexpr\jsbud-\jswa\relax
+\else\jswa=0.5\jsbud\jswb=0.5\jsbud\fi\fi\fi\fi
+\global\jswa=\jswa\global\jswb=\jswb\global\jswc=\jswc\relax}
+\newcommand\jscell[3]{\settowidth\jsnat{#3}\ifdim\jsnat>\dimexpr#1+0.1pt\relax\parbox[t]{#1}{#2#3}\else#3\fi}
+
+\begin{document}
+\noindent\begin{minipage}[b]{0.58\textwidth}\raggedright
+  {\Huge\textbf{Aarav Sharma}}\\[4pt]
+  \href{https://linkedin.com/in/aarav-example}{\uline{linkedin.\allowbreak{}com/\allowbreak{}in/\allowbreak{}aarav-\allowbreak{}example}} $|$ \href{https://github.com/aarav-example}{\uline{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example}}
+\end{minipage}\hfill\begin{minipage}[b]{0.4\textwidth}\raggedleft
+  Location: Pune, India\\
+  Email: \href{mailto:aarav.sharma@example.com}{\uline{aarav.\allowbreak{}sharma@\allowbreak{}example.\allowbreak{}com}} $|$ Mobile: +91 98765 43210
+\end{minipage}\par
+\section{Data Analyst}
+\small{Data analyst with 3 years of experience turning retail sales data into weekly decisions with SQL, Excel and Power BI.}
+\section{Skills}
+\resumeHeadingListStart{}
+\resumeSectionType{Data}{:}{SQL, Excel, Power BI, Python, pandas}
+\resumeSectionType{Business}{:}{Retail KPIs, reporting, stakeholder communication}
+\resumeHeadingListEnd{}
+\section{Experience}
+\resumeHeadingListStart{}
+\resumeQuadHeading{Data Analyst}{Jun 2023 -- Present}{Brightline Retail}{Pune}
+\resumeItemListStart{}
+\resumeItem{Built Power BI dashboards used by 40 store managers every week.}
+\resumeItem{Traced a regional sales drop to two stores out of stock of a top product; sales recovered within a month.}
+\resumeItem{Automated the weekly sales report in Python and pandas, cutting it from two days to two hours.}
+\resumeItemListEnd{}
+\resumeQuadHeading{Data Analyst Intern}{Jan 2023 -- May 2023}{Northwind Analytics}{Pune}
+\resumeItemListStart{}
+\resumeItem{Cleaned and merged 40,000 customer records in SQL, removing 18\% duplicates.}
+\resumeItemListEnd{}
+\resumeHeadingListEnd{}
+\section{Education}
+\resumeHeadingListStart{}
+\resumeQuadHeading{Savitribai Phule Pune University}{Pune}{B.Com}{2019 -- 2022}
+\resumeItemListStart{}
+\resumeItem{Google Data Analytics Certificate (2023)}
+\resumeItemListEnd{}
+\resumeHeadingListEnd{}
+\section{Projects}
+\resumeHeadingListStart{}
+\resumeTrioHeading{Sales Forecast}{Python, pandas, Prophet -- \href{https://github.com/aarav-example/forecast}{\uline{github.\allowbreak{}com/\allowbreak{}aarav-\allowbreak{}example/\allowbreak{}forecast}}}{2024}
+\resumeItemListStart{}
+\resumeItem{Forecast weekly store sales within 6\% error for 60 stores.}
+\resumeItemListEnd{}
+\resumeHeadingListEnd{}
+\section{Achievements}
+\resumeItemListStart{}
+\resumeItem{Employee of the quarter, Brightline Retail (Q2 2024)}
+\resumeItemListEnd{}
+\end{document}
